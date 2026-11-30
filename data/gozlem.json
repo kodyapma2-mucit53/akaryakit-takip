@@ -5264,11 +5264,20 @@
   "yon": "zam",
   "tutar": 3.6,
   "siteler": [
+   "24 Saat Gazetesi",
+   "Aksu TV Haber",
    "Akyazi.Net",
+   "Gazete Kritik",
    "Gazete Memur",
+   "GazeteKalem",
+   "Güneş TV",
    "Haber Kenti",
    "Haber Vakti",
+   "Haber3",
+   "Habererk.com",
    "Habertürk",
+   "Independent Türkçe",
+   "Instagram",
    "Kenthaber27",
    "Kocaeli Denge",
    "Konya Yenigün",
@@ -5293,7 +5302,10 @@
    "YeniSöke Gazetesi",
    "Yeniçağ Gazetesi",
    "abcgazetesi",
+   "bursa tv",
    "haber asır",
+   "haberonses.com",
+   "İşçi Haber",
    "Şırnak Haber 73"
   ]
  },
@@ -5329,6 +5341,77 @@
    "Yeni Şebinkarahisar Gazetesi",
    "YeniSöke Gazetesi",
    "haber asır"
+  ]
+ },
+ {
+  "gun": "2026-11-30",
+  "yakit": "lpg",
+  "yon": "indirim",
+  "tutar": 9.0,
+  "siteler": [
+   "12punto",
+   "Ajans04",
+   "Artı Siirt",
+   "Ekonomim",
+   "Kamudanhaber",
+   "Medya Rota",
+   "Memur 365",
+   "Memur Postası",
+   "Memurlar.Net",
+   "Notbir",
+   "Paratic Haber",
+   "Sabah",
+   "Sakarya Haber",
+   "Saray Medya",
+   "Siirt haber",
+   "Son Dakika",
+   "Yeniçağ Gazetesi",
+   "paratic",
+   "politikam.com",
+   "Öğretmenler Sitesi",
+   "Şehrivan"
+  ]
+ },
+ {
+  "gun": "2026-11-30",
+  "yakit": "benzin",
+  "yon": "zam",
+  "tutar": 4.15,
+  "siteler": [
+   "24 Saat Gazetesi",
+   "Aksu TV Haber",
+   "Gazete Kritik",
+   "Güneş TV",
+   "Haber3",
+   "Instagram",
+   "bursa tv",
+   "haber asır",
+   "haberonses.com",
+   "İşçi Haber"
+  ]
+ },
+ {
+  "gun": "2026-11-30",
+  "yakit": "motorin",
+  "yon": "zam",
+  "tutar": 5.52,
+  "siteler": [
+   "Ajans04",
+   "Avaz Türk",
+   "Tokat Haber",
+   "Türkiye Eğitim",
+   "Yüksekova Halkın Sesi"
+  ]
+ },
+ {
+  "gun": "2026-11-30",
+  "yakit": "benzin",
+  "yon": "zam",
+  "tutar": 3.6,
+  "siteler": [
+   "GazeteKalem",
+   "Habererk.com",
+   "Independent Türkçe"
   ]
  }
 ]
