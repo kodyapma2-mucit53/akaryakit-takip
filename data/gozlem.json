@@ -5413,5 +5413,94 @@
    "Habererk.com",
    "Independent Türkçe"
   ]
+ },
+ {
+  "gun": "2026-12-01",
+  "yakit": "motorin",
+  "yon": "zam",
+  "tutar": 3.6,
+  "siteler": [
+   "24 Saat Gazetesi",
+   "Aksu TV Haber",
+   "Gazete Kritik",
+   "GazeteKalem",
+   "Güneş TV",
+   "Haber3",
+   "Habererk.com",
+   "Independent Türkçe",
+   "Instagram",
+   "Kamu Personeli Alımı",
+   "Yozgat Hakimiyet",
+   "bursa tv",
+   "haberonses.com",
+   "İşçi Haber"
+  ]
+ },
+ {
+  "gun": "2026-12-01",
+  "yakit": "benzin",
+  "yon": "zam",
+  "tutar": 4.15,
+  "siteler": [
+   "24 Saat Gazetesi",
+   "Aksu TV Haber",
+   "Gazete Kritik",
+   "Güneş TV",
+   "Haber3",
+   "Instagram",
+   "Kamu Personeli Alımı",
+   "Yozgat Hakimiyet",
+   "bursa tv",
+   "haberonses.com",
+   "İşçi Haber"
+  ]
+ },
+ {
+  "gun": "2026-12-01",
+  "yakit": "lpg",
+  "yon": "indirim",
+  "tutar": 4.2,
+  "siteler": [
+   "Anka Haber",
+   "Anka Haber Ajansı",
+   "Büyük Sivas Haber",
+   "Ensonhaber",
+   "GazeteKalem",
+   "Haber61",
+   "Notbir",
+   "Timeturk"
+  ]
+ },
+ {
+  "gun": "2026-12-01",
+  "yakit": "motorin",
+  "yon": "zam",
+  "tutar": 5.52,
+  "siteler": [
+   "Ajans04",
+   "Avaz Türk",
+   "Tokat Haber",
+   "Yüksekova Halkın Sesi"
+  ]
+ },
+ {
+  "gun": "2026-12-01",
+  "yakit": "benzin",
+  "yon": "zam",
+  "tutar": 3.6,
+  "siteler": [
+   "GazeteKalem",
+   "Habererk.com",
+   "Independent Türkçe"
+  ]
+ },
+ {
+  "gun": "2026-12-01",
+  "yakit": "lpg",
+  "yon": "indirim",
+  "tutar": 9.0,
+  "siteler": [
+   "Ajans04"
+  ]
  }
 ]
