@@ -1,7 +1,5 @@
 {
  "gonderilen": {
-  "2026-11-28|motorin|zam|None": "2026-11-28T21:26:40.352745+03:00",
-  "2026-11-28|benzin|zam|None": "2026-11-28T21:26:40.352745+03:00",
   "2026-11-30|motorin|zam|3.6": "2026-11-30T01:52:23.001134+03:00",
   "2026-11-30|benzin|zam|4.16": "2026-11-30T01:52:23.001134+03:00",
   "2026-11-30|motorin|zam|None": "2026-11-30T19:07:56.550995+03:00",
@@ -12,26 +10,28 @@
   "2026-11-30|motorin|zam|5.52": "2026-11-30T19:07:56.550995+03:00",
   "2026-11-30|benzin|zam|3.6": "2026-11-30T19:07:56.550995+03:00",
   "2026-12-01|lpg|indirim|None": "2026-12-01T10:15:00.070873+03:00",
-  "2026-12-01|lpg|indirim|4.2": "2026-12-01T10:15:00.070873+03:00"
+  "2026-12-01|lpg|indirim|4.2": "2026-12-01T10:15:00.070873+03:00",
+  "2026-12-02|motorin|zam|3.6": "2026-12-02T07:57:22.846751+03:00",
+  "2026-12-02|benzin|zam|3.6": "2026-12-02T07:57:22.846751+03:00"
  },
- "son_calisma": "2026-12-01T10:15:00.070873+03:00",
+ "son_calisma": "2026-12-02T07:57:22.846751+03:00",
  "opet_son": {
   "34": {
    "il": "İstanbul",
    "fiyat": {
-    "benzin": 68.28,
-    "motorin": 84.51
+    "benzin": 72.49,
+    "motorin": 88.15
    }
   },
   "25": {
    "il": "Erzurum",
    "fiyat": {
-    "benzin": 70.49,
-    "motorin": 86.78
+    "benzin": 74.7,
+    "motorin": 90.42
    }
   }
  },
- "opet_lastupdate": "26.11.2026",
+ "opet_lastupdate": "02.12.2026",
  "opet_urun_adlari": [
   "Fuel Oil",
   "Gazyağı",
@@ -42,8 +42,8 @@
   "Yüksek Kükürtlü Fuel Oil"
  ],
  "son_pompa_degisim": {
-  "motorin": "2026-11-26",
-  "benzin": "2026-11-25"
+  "motorin": "2026-12-02",
+  "benzin": "2026-12-02"
  },
  "degisim_gecmis": [
   [
@@ -160,6 +160,16 @@
    "motorin",
    "2026-11-26",
    -4.3
+  ],
+  [
+   "benzin",
+   "2026-12-02",
+   4.21
+  ],
+  [
+   "motorin",
+   "2026-12-02",
+   3.64
   ]
  ],
  "site_karnesi": {
@@ -177,10 +187,10 @@
   },
   "Ajans04": {
    "dogru": 2,
-   "yanlis": 1
+   "yanlis": 2
   },
   "Aksu TV Haber": {
-   "dogru": 5,
+   "dogru": 7,
    "yanlis": 5
   },
   "Anadolu Ekspres Gazetesi": {
@@ -277,7 +287,7 @@
   },
   "Türkiye Eğitim": {
    "dogru": 1,
-   "yanlis": 3
+   "yanlis": 4
   },
   "Veryansın TV": {
    "dogru": 2,
@@ -288,7 +298,7 @@
    "yanlis": 2
   },
   "Yeniçağ Gazetesi": {
-   "dogru": 2,
+   "dogru": 3,
    "yanlis": 8
   },
   "Yeşil Afşin Gazetesi": {
@@ -428,7 +438,7 @@
    "yanlis": 0
   },
   "Medyaradar": {
-   "dogru": 1,
+   "dogru": 3,
    "yanlis": 1
   },
   "Muğla Yenigün": {
@@ -520,7 +530,7 @@
    "yanlis": 0
   },
   "YeniSöke Gazetesi": {
-   "dogru": 1,
+   "dogru": 3,
    "yanlis": 1
   },
   "Yıldırım Gazetesi": {
@@ -528,7 +538,7 @@
    "yanlis": 3
   },
   "haberonses.com": {
-   "dogru": 1,
+   "dogru": 3,
    "yanlis": 2
   },
   "orduyenidonem.com.tr": {
@@ -596,7 +606,7 @@
    "yanlis": 2
   },
   "Instagram": {
-   "dogru": 4,
+   "dogru": 6,
    "yanlis": 2
   },
   "Lider Haber": {
@@ -604,7 +614,7 @@
    "yanlis": 1
   },
   "Manşet Haber": {
-   "dogru": 1,
+   "dogru": 3,
    "yanlis": 1
   },
   "NNC Haber": {
@@ -616,7 +626,7 @@
    "yanlis": 4
   },
   "Süper Kanal TV": {
-   "dogru": 0,
+   "dogru": 2,
    "yanlis": 2
   },
   "İnegöl Online": {
@@ -692,7 +702,7 @@
    "yanlis": 2
   },
   "Yeni Şafak": {
-   "dogru": 0,
+   "dogru": 2,
    "yanlis": 2
   },
   "tv100 Haber": {
@@ -704,7 +714,7 @@
    "yanlis": 4
   },
   "Gazete Kritik": {
-   "dogru": 2,
+   "dogru": 4,
    "yanlis": 3
   },
   "YENİ ASYA": {
@@ -736,11 +746,11 @@
    "yanlis": 4
   },
   "Haber3": {
-   "dogru": 1,
+   "dogru": 3,
    "yanlis": 1
   },
   "Niksar Danişmend": {
-   "dogru": 0,
+   "dogru": 2,
    "yanlis": 2
   },
   "Sivas İrade": {
@@ -820,7 +830,7 @@
    "yanlis": 2
   },
   "24 Saat Gazetesi": {
-   "dogru": 3,
+   "dogru": 5,
    "yanlis": 0
   },
   "Anadolu Gazetesi": {
@@ -868,7 +878,7 @@
    "yanlis": 3
   },
   "Habertürk": {
-   "dogru": 1,
+   "dogru": 3,
    "yanlis": 3
   },
   "Halikarnas Haber": {
@@ -876,7 +886,7 @@
    "yanlis": 2
   },
   "Kocaeli Denge": {
-   "dogru": 2,
+   "dogru": 4,
    "yanlis": 5
   },
   "Kocaeli Gazetesi": {
@@ -928,7 +938,7 @@
    "yanlis": 2
   },
   "Sonsöz Gazetesi": {
-   "dogru": 2,
+   "dogru": 4,
    "yanlis": 2
   },
   "TRHaber": {
@@ -948,7 +958,7 @@
    "yanlis": 2
   },
   "Toros Gazetesi": {
-   "dogru": 2,
+   "dogru": 4,
    "yanlis": 2
   },
   "Van Haber Gazetesi": {
@@ -956,7 +966,7 @@
    "yanlis": 2
   },
   "Yeni Şebinkarahisar Gazetesi": {
-   "dogru": 1,
+   "dogru": 3,
    "yanlis": 2
   },
   "www.duzcetv.com": {
@@ -1080,7 +1090,7 @@
    "yanlis": 1
   },
   "Siirt haber": {
-   "dogru": 2,
+   "dogru": 4,
    "yanlis": 1
   },
   "Son Mühür": {
@@ -1104,7 +1114,7 @@
    "yanlis": 2
   },
   "İşçi Haber": {
-   "dogru": 0,
+   "dogru": 2,
    "yanlis": 2
   },
   "Sakarya Postası": {
@@ -1208,8 +1218,8 @@
    "yanlis": 1
   },
   "GazeteKalem": {
-   "dogru": 0,
-   "yanlis": 1
+   "dogru": 1,
+   "yanlis": 2
   },
   "Medyascope": {
    "dogru": 0,
@@ -1272,7 +1282,7 @@
    "yanlis": 1
   },
   "Akyazi.Net": {
-   "dogru": 1,
+   "dogru": 3,
    "yanlis": 0
   },
   "Diyarbakır Olay Gazetesi": {
@@ -1296,11 +1306,11 @@
    "yanlis": 1
   },
   "Medyabar": {
-   "dogru": 1,
+   "dogru": 3,
    "yanlis": 0
   },
   "Medyahaber.com": {
-   "dogru": 1,
+   "dogru": 2,
    "yanlis": 0
   },
   "Muşkara Haber": {
@@ -1328,7 +1338,7 @@
    "yanlis": 0
   },
   "Şırnak Haber 73": {
-   "dogru": 1,
+   "dogru": 2,
    "yanlis": 1
   },
   "24 Saat Gazetesi Ankara": {
@@ -1396,7 +1406,7 @@
    "yanlis": 1
   },
   "Güneş TV": {
-   "dogru": 1,
+   "dogru": 3,
    "yanlis": 1
   },
   "Haber Sunum": {
@@ -1432,7 +1442,7 @@
    "yanlis": 1
   },
   "abcgazetesi": {
-   "dogru": 0,
+   "dogru": 1,
    "yanlis": 2
   },
   "elipshaber.com": {
@@ -1528,7 +1538,7 @@
    "yanlis": 1
   },
   "Medya Yenigün Gazetesi": {
-   "dogru": 0,
+   "dogru": 2,
    "yanlis": 1
   },
   "Düzce Gazete Efsane": {
@@ -1536,7 +1546,7 @@
    "yanlis": 3
   },
   "bursa tv": {
-   "dogru": 0,
+   "dogru": 2,
    "yanlis": 1
   },
   "Antakya Gazetesi": {
@@ -1576,7 +1586,7 @@
    "yanlis": 1
   },
   "Sakarya Yenihaber": {
-   "dogru": 0,
+   "dogru": 2,
    "yanlis": 1
   },
   "Yeni Bakış Gazetesi İzmir": {
@@ -1604,7 +1614,7 @@
    "yanlis": 0
   },
   "Haber Kenti": {
-   "dogru": 1,
+   "dogru": 3,
    "yanlis": 1
   },
   "Kahramanmaraş Bugün Gazetesi": {
@@ -1612,7 +1622,7 @@
    "yanlis": 0
   },
   "Kenthaber27": {
-   "dogru": 1,
+   "dogru": 3,
    "yanlis": 0
   },
   "Maraş Ana Haber": {
@@ -1640,8 +1650,8 @@
    "yanlis": 2
   },
   "Habererk.com": {
-   "dogru": 0,
-   "yanlis": 3
+   "dogru": 1,
+   "yanlis": 4
   },
   "Haber Fokus": {
    "dogru": 0,
@@ -1688,7 +1698,7 @@
    "yanlis": 1
   },
   "Kamu Personeli Alımı": {
-   "dogru": 0,
+   "dogru": 2,
    "yanlis": 1
   },
   "Memur Postası": {
@@ -1732,11 +1742,11 @@
    "yanlis": 0
   },
   "Saray Medya": {
-   "dogru": 1,
+   "dogru": 2,
    "yanlis": 0
   },
   "Son Mühür Haber": {
-   "dogru": 1,
+   "dogru": 3,
    "yanlis": 0
   },
   "Türkiye İş Dünyası Haberleri": {
@@ -1760,6 +1770,54 @@
    "yanlis": 0
   },
   "RayHaber": {
+   "dogru": 0,
+   "yanlis": 1
+  },
+  "Gazete Memur": {
+   "dogru": 2,
+   "yanlis": 0
+  },
+  "Haber Vakti": {
+   "dogru": 2,
+   "yanlis": 0
+  },
+  "Konya Yenigün": {
+   "dogru": 2,
+   "yanlis": 0
+  },
+  "Referans Gazetesi": {
+   "dogru": 2,
+   "yanlis": 0
+  },
+  "Sakarya Yenigün Gazetesi": {
+   "dogru": 2,
+   "yanlis": 0
+  },
+  "Yeni Asır": {
+   "dogru": 2,
+   "yanlis": 0
+  },
+  "haber asır": {
+   "dogru": 2,
+   "yanlis": 0
+  },
+  "Independent Türkçe": {
+   "dogru": 1,
+   "yanlis": 1
+  },
+  "Yozgat Hakimiyet": {
+   "dogru": 2,
+   "yanlis": 0
+  },
+  "Avaz Türk": {
+   "dogru": 0,
+   "yanlis": 1
+  },
+  "Tokat Haber": {
+   "dogru": 0,
+   "yanlis": 1
+  },
+  "Yüksekova Halkın Sesi": {
    "dogru": 0,
    "yanlis": 1
   }
