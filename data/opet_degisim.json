@@ -417,5 +417,24 @@
     "yeni": 90.42
    }
   ]
+ },
+ {
+  "zaman": "2026-12-03T07:52+03:00",
+  "lastUpdate": "03.12.2026",
+  "erken": false,
+  "degisimler": [
+   {
+    "il": "İstanbul",
+    "yakit": "motorin",
+    "eski": 88.15,
+    "yeni": 91.22
+   },
+   {
+    "il": "Erzurum",
+    "yakit": "motorin",
+    "eski": 90.42,
+    "yeni": 93.49
+   }
+  ]
  }
 ]

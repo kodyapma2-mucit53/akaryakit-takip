@@ -5627,5 +5627,88 @@
    "Tigris Haber",
    "Yeniçağ Gazetesi"
   ]
+ },
+ {
+  "gun": "2026-12-03",
+  "yakit": "lpg",
+  "yon": "indirim",
+  "tutar": 4.2,
+  "siteler": [
+   "Akyazı Haber Akyazı'nın Bir Numaralı Haber Sitesi",
+   "Alanya Postası",
+   "Bizim Sivas Gazetesi",
+   "Doviz.com",
+   "Doğruhaber",
+   "EKOTÜRK",
+   "Fethiye Haber",
+   "GZT",
+   "Gazete Zebra",
+   "Haber Dairesi",
+   "Haber3",
+   "Haberton",
+   "Habertürk",
+   "Hasret Gazetesi",
+   "KARAR",
+   "Malatya Sonsöz Haber",
+   "Manşet Haber",
+   "Maraş Ana Haber",
+   "Milli Gazete",
+   "Milli İrade Gazetesi",
+   "Seydişehir Haber",
+   "T54",
+   "TRHaber",
+   "Tirebolu Haber",
+   "Tv42 Haber",
+   "Urfanın Nabzı",
+   "Yaşam Gazetesi",
+   "bursa tv",
+   "haberonses.com",
+   "politikam.com",
+   "İstanbul Ticaret Gazetesi",
+   "Şehrivan"
+  ]
+ },
+ {
+  "gun": "2026-12-03",
+  "yakit": "motorin",
+  "yon": "zam",
+  "tutar": 3.09,
+  "siteler": [
+   "Ajans04",
+   "Aksu TV Haber",
+   "Arifiye'den Haber",
+   "BESNİ GÜNCEL",
+   "Dosya Haber",
+   "Dürüst Haber",
+   "Düzce Gazete Efsane",
+   "Ege Postası",
+   "Gazete Merhaba",
+   "GazeteKalem",
+   "Haber Ege",
+   "Haber Expres",
+   "Haber Fokus",
+   "Haber Gündemim",
+   "Haberler",
+   "Instagram",
+   "Kent Gazetesi",
+   "Kısa Dalga",
+   "Medyabar",
+   "Milli Gazete",
+   "Son Dakika",
+   "Yeni Alanya",
+   "dokuz8HABER",
+   "ekovitrin",
+   "İstanbul Ticaret Gazetesi"
+  ]
+ },
+ {
+  "gun": "2026-12-03",
+  "yakit": "motorin",
+  "yon": "zam",
+  "tutar": 3.0,
+  "siteler": [
+   "Borsatek",
+   "Yeniçağ Gazetesi"
+  ]
  }
 ]
