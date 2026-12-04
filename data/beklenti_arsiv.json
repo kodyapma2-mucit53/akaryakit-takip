@@ -1,31 +1,6 @@
 [
  {
   "gun": "2026-11-04",
-  "yakit": "lpg",
-  "yon": "zam",
-  "tutar": 9.0,
-  "siteler": [
-   "Batman Pusula Gazetesi",
-   "Bölgenin Sesi Gazetesi",
-   "Gazete Aydın",
-   "Medya Gazete",
-   "bursa tv"
-  ]
- },
- {
-  "gun": "2026-11-04",
-  "yakit": "lpg",
-  "yon": "zam",
-  "tutar": 9.0,
-  "siteler": [
-   "Batman Pusula Gazetesi",
-   "Gazete Aydın",
-   "Medya Gazete",
-   "bursa tv"
-  ]
- },
- {
-  "gun": "2026-11-04",
   "yakit": "benzin",
   "yon": "indirim",
   "tutar": null,
@@ -18660,6 +18635,28 @@
  },
  {
   "gun": "2026-12-04",
+  "yakit": "lpg",
+  "yon": "indirim",
+  "tutar": null,
+  "siteler": [
+   "Alanya Postası",
+   "Hasret Gazetesi",
+   "Manşet Haber"
+  ]
+ },
+ {
+  "gun": "2026-12-05",
+  "yakit": "motorin",
+  "yon": "zam",
+  "tutar": null,
+  "siteler": [
+   "Alanya Postası",
+   "Hasret Gazetesi",
+   "Manşet Haber"
+  ]
+ },
+ {
+  "gun": "2026-12-05",
   "yakit": "lpg",
   "yon": "indirim",
   "tutar": null,
