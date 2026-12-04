@@ -5,35 +5,6 @@
   "yon": "zam",
   "tutar": 9.0,
   "siteler": [
-   "Amed TV",
-   "Batman Pusula Gazetesi",
-   "Bölgenin Sesi Gazetesi",
-   "DENİZLİ24HABER",
-   "Gazete Aydın",
-   "Medya Gazete",
-   "bursa tv"
-  ]
- },
- {
-  "gun": "2026-11-04",
-  "yakit": "lpg",
-  "yon": "zam",
-  "tutar": 9.0,
-  "siteler": [
-   "Batman Pusula Gazetesi",
-   "Bölgenin Sesi Gazetesi",
-   "DENİZLİ24HABER",
-   "Gazete Aydın",
-   "Medya Gazete",
-   "bursa tv"
-  ]
- },
- {
-  "gun": "2026-11-04",
-  "yakit": "lpg",
-  "yon": "zam",
-  "tutar": 9.0,
-  "siteler": [
    "Batman Pusula Gazetesi",
    "Bölgenin Sesi Gazetesi",
    "Gazete Aydın",
@@ -18672,6 +18643,28 @@
   "siteler": [
    "Aksu TV Haber",
    "DENİZLİ24HABER",
+   "Hasret Gazetesi",
+   "Manşet Haber"
+  ]
+ },
+ {
+  "gun": "2026-12-04",
+  "yakit": "motorin",
+  "yon": "zam",
+  "tutar": null,
+  "siteler": [
+   "Alanya Postası",
+   "Hasret Gazetesi",
+   "Manşet Haber"
+  ]
+ },
+ {
+  "gun": "2026-12-04",
+  "yakit": "lpg",
+  "yon": "indirim",
+  "tutar": null,
+  "siteler": [
+   "Alanya Postası",
    "Hasret Gazetesi",
    "Manşet Haber"
   ]
