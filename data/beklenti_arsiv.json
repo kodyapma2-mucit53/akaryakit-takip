@@ -3,30 +3,6 @@
   "gun": "2026-11-04",
   "yakit": "lpg",
   "yon": "zam",
-  "tutar": null,
-  "siteler": [
-   "Amed TV",
-   "Batman Pusula Gazetesi",
-   "DENİZLİ24HABER",
-   "Medya Gazete",
-   "bursa tv"
-  ]
- },
- {
-  "gun": "2026-11-04",
-  "yakit": "benzin",
-  "yon": "indirim",
-  "tutar": 4.0,
-  "siteler": [
-   "Kayseri Anadolu Haber",
-   "Kayserim.net",
-   "NTV Haber"
-  ]
- },
- {
-  "gun": "2026-11-04",
-  "yakit": "lpg",
-  "yon": "zam",
   "tutar": 9.0,
   "siteler": [
    "Amed TV",
@@ -18673,6 +18649,31 @@
    "Cumhuriyet",
    "Mynet Finans",
    "Yeni Asır"
+  ]
+ },
+ {
+  "gun": "2026-12-04",
+  "yakit": "motorin",
+  "yon": "zam",
+  "tutar": null,
+  "siteler": [
+   "A Haber",
+   "Aksu TV Haber",
+   "Gazete Oksijen",
+   "Hasret Gazetesi",
+   "Manşet Haber"
+  ]
+ },
+ {
+  "gun": "2026-12-04",
+  "yakit": "lpg",
+  "yon": "indirim",
+  "tutar": null,
+  "siteler": [
+   "Aksu TV Haber",
+   "DENİZLİ24HABER",
+   "Hasret Gazetesi",
+   "Manşet Haber"
   ]
  }
 ]
