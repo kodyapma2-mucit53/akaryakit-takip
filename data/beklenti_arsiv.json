@@ -5,17 +5,6 @@
   "yon": "indirim",
   "tutar": null,
   "siteler": [
-   "Kayseri Anadolu Haber",
-   "Konya Yenigün",
-   "Urfanatik"
-  ]
- },
- {
-  "gun": "2026-11-04",
-  "yakit": "benzin",
-  "yon": "indirim",
-  "tutar": null,
-  "siteler": [
    "Enerji Ekonomisi",
    "Evrensel.net",
    "Kayseri Anadolu Haber",
@@ -18664,6 +18653,17 @@
    "Alanya Postası",
    "Hasret Gazetesi",
    "Manşet Haber"
+  ]
+ },
+ {
+  "gun": "2026-12-05",
+  "yakit": "motorin",
+  "yon": "zam",
+  "tutar": 3.09,
+  "siteler": [
+   "Alanya Postası",
+   "Hasret Gazetesi",
+   "Larende.com"
   ]
  }
 ]
