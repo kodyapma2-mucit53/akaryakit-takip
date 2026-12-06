@@ -3,28 +3,6 @@
   "gun": "2026-11-05",
   "yakit": "benzin",
   "yon": "indirim",
-  "tutar": 6.0,
-  "siteler": [
-   "Aksu TV Haber",
-   "Diken",
-   "Kayserim.net"
-  ]
- },
- {
-  "gun": "2026-11-05",
-  "yakit": "lpg",
-  "yon": "zam",
-  "tutar": 9.0,
-  "siteler": [
-   "Malatya Güncel",
-   "Manşet Haber",
-   "bursa tv"
-  ]
- },
- {
-  "gun": "2026-11-05",
-  "yakit": "benzin",
-  "yon": "indirim",
   "tutar": null,
   "siteler": [
    "A Haber",
@@ -19198,6 +19176,69 @@
    "Yeniçağ Gazetesi",
    "Yerköy Gazetesi",
    "politikam.com"
+  ]
+ },
+ {
+  "gun": "2026-12-06",
+  "yakit": "motorin",
+  "yon": "indirim",
+  "tutar": 5.72,
+  "siteler": [
+   "AVAZTÜRK",
+   "Adıyaman Güne Bakış Gazetesi",
+   "Antalya Körfez Gazetesi",
+   "Aydın Haberleri",
+   "Bodrum Olay Gazetesi",
+   "Büyük Alanya TV",
+   "Egemen Gazetesi",
+   "Haber61",
+   "Haberler",
+   "Hamle Gazetesi",
+   "Kamudanhaber",
+   "Kırşehir Memleket Haber Portalı",
+   "Memleket",
+   "Memurlar.Net",
+   "Mihrap Haber",
+   "Samsun Ekip Haber",
+   "Son Dakika",
+   "Van Olay",
+   "Yeni Alanya",
+   "Yeni Alanya Gazetesi",
+   "Yeni Giresun Gazetesi",
+   "Yeşil Sivaslı Gazetesi",
+   "İnegöl Yerel Haber",
+   "İstanbul Ticaret Gazetesi",
+   "İşin Olsa"
+  ]
+ },
+ {
+  "gun": "2026-12-06",
+  "yakit": "motorin",
+  "yon": "indirim",
+  "tutar": null,
+  "siteler": [
+   "2Eylül Haber",
+   "Bafra55.net",
+   "Batman Rehber Gazetesi",
+   "Bizim Ankara",
+   "Bursa Hayat Gazetesi",
+   "Ege Telgraf",
+   "Erzincan Net",
+   "Eskişehir Haberleri",
+   "Eskişehir Yenigün Gazetesi",
+   "Gazete Merhaba",
+   "Haber.com",
+   "HaberTS",
+   "Hatay Asi Gazetesi",
+   "Kocaeli Şehir Gazetesi",
+   "Marmara Bölge",
+   "Medyahaber.com",
+   "Samsun Gazetesi",
+   "Uyan 32",
+   "politikam.com",
+   "urfahaber.com",
+   "Çorum Hakimiyet",
+   "Öz Diyarbakır Gazetesi"
   ]
  }
 ]
