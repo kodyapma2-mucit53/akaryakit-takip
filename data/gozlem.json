@@ -6032,20 +6032,27 @@
    "Ege Alternatif",
    "GZT",
    "Gazete Arena",
+   "Gazete Memur",
    "Gazete Oksijen",
    "Gazete Vatan",
    "Gerçek Haberci",
+   "Haber Aktüel",
    "Haber Kenti",
+   "Haber Rize",
    "Haber.com",
    "Haberler",
    "Instagram",
    "Kanal Urfa",
    "Karamandan.com",
+   "Konya Şehir Haberleri",
    "Malatya Söz",
    "Mardin Life",
    "Muhalif",
+   "Ortadoğu Gazetesi",
    "Pamukova Halk",
    "Paratic Haber",
+   "Radyo Trafik",
+   "Referans Türk",
    "Sakarya Son Dakika",
    "Samsun Cep Haber",
    "Sağlık Personeli Haber Net",
@@ -6080,6 +6087,16 @@
   "tutar": 0.72,
   "siteler": [
    "Gazete Oksijen"
+  ]
+ },
+ {
+  "gun": "2026-12-08",
+  "yakit": "motorin",
+  "yon": "indirim",
+  "tutar": 5.6,
+  "siteler": [
+   "Aydınlık",
+   "Instagram"
   ]
  }
 ]
