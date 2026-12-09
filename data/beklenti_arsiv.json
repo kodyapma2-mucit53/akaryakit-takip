@@ -1,25 +1,6 @@
 [
  {
   "gun": "2026-11-05",
-  "yakit": "benzin",
-  "yon": "indirim",
-  "tutar": 6.08,
-  "siteler": [
-   "16 Haber",
-   "AjansHaber",
-   "EHA Medya",
-   "Haberlisin",
-   "Muğla Yenigün",
-   "Paratic Haber",
-   "Yaşam Gazetesi",
-   "Yeni Alanya",
-   "Yeni Alanya Gazetesi",
-   "Yeniçağ Gazetesi",
-   "kayserihaber.com"
-  ]
- },
- {
-  "gun": "2026-11-05",
   "yakit": "motorin",
   "yon": "indirim",
   "tutar": null,
@@ -19354,6 +19335,29 @@
    "Kanal Urfa",
    "Radyo Trafik",
    "Ulusal Post"
+  ]
+ },
+ {
+  "gun": "2026-12-09",
+  "yakit": "motorin",
+  "yon": "indirim",
+  "tutar": null,
+  "siteler": [
+   "A Haber",
+   "Artı Gerçek",
+   "Babaeski Söz Gazetesi",
+   "Batman Gazetesi",
+   "BirGün Gazetesi",
+   "Ege Postası",
+   "Evrensel",
+   "Haber Denizli",
+   "Howl.Link",
+   "Kuzey Ekspres",
+   "Son Dakika",
+   "Sonsöz Gazetesi",
+   "Yeni Akit Gazetesi",
+   "Yenigün Gazetesi",
+   "İmza Gazetesi"
   ]
  }
 ]
