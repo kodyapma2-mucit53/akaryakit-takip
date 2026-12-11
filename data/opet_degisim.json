@@ -467,5 +467,24 @@
     "yeni": 88.0
    }
   ]
+ },
+ {
+  "zaman": "2026-12-11T07:43+03:00",
+  "lastUpdate": "11.12.2026",
+  "erken": false,
+  "degisimler": [
+   {
+    "il": "İstanbul",
+    "yakit": "benzin",
+    "eski": 72.59,
+    "yeni": 74.66
+   },
+   {
+    "il": "Erzurum",
+    "yakit": "benzin",
+    "eski": 74.8,
+    "yeni": 76.87
+   }
+  ]
  }
 ]

@@ -3,26 +3,28 @@
   "2026-12-09|motorin|indirim|None": "2026-12-09T02:29:21.511335+03:00",
   "2026-12-09|motorin|indirim|5.72": "2026-12-09T02:29:21.511335+03:00",
   "2026-12-10|benzin|zam|None": "2026-12-10T14:32:30.408320+03:00",
-  "2026-12-10|benzin|zam|2.1": "2026-12-10T14:32:30.408320+03:00"
+  "2026-12-10|benzin|zam|2.1": "2026-12-10T14:32:30.408320+03:00",
+  "baski|motorin|2026-12-08|-|1": "2026-12-11T07:43:20.274916+03:00",
+  "2026-12-11|motorin|indirim|None": "2026-12-11T07:43:20.274916+03:00"
  },
- "son_calisma": "2026-12-10T14:32:30.408320+03:00",
+ "son_calisma": "2026-12-11T07:43:20.274916+03:00",
  "opet_son": {
   "34": {
    "il": "İstanbul",
    "fiyat": {
-    "benzin": 72.59,
+    "benzin": 74.66,
     "motorin": 85.73
    }
   },
   "25": {
    "il": "Erzurum",
    "fiyat": {
-    "benzin": 74.8,
+    "benzin": 76.87,
     "motorin": 88.0
    }
   }
  },
- "opet_lastupdate": "08.12.2026",
+ "opet_lastupdate": "11.12.2026",
  "opet_urun_adlari": [
   "Fuel Oil",
   "Gazyağı",
@@ -34,7 +36,7 @@
  ],
  "son_pompa_degisim": {
   "motorin": "2026-12-08",
-  "benzin": "2026-12-08"
+  "benzin": "2026-12-11"
  },
  "degisim_gecmis": [
   [
@@ -176,6 +178,11 @@
    "motorin",
    "2026-12-08",
    -5.49
+  ],
+  [
+   "benzin",
+   "2026-12-11",
+   2.07
   ]
  ],
  "site_karnesi": {
@@ -228,7 +235,7 @@
    "yanlis": 0
   },
   "Egeli Gazete": {
-   "dogru": 6,
+   "dogru": 7,
    "yanlis": 1
   },
   "Haber Ekspres": {
@@ -240,7 +247,7 @@
    "yanlis": 3
   },
   "Haberlisin": {
-   "dogru": 2,
+   "dogru": 3,
    "yanlis": 2
   },
   "Karamanhaberleri.com": {
@@ -260,11 +267,11 @@
    "yanlis": 2
   },
   "Malatya Güncel": {
-   "dogru": 2,
+   "dogru": 3,
    "yanlis": 0
   },
   "Mardin Life": {
-   "dogru": 3,
+   "dogru": 4,
    "yanlis": 2
   },
   "Milli Gazete": {
@@ -292,11 +299,11 @@
    "yanlis": 2
   },
   "Türkiye Eğitim": {
-   "dogru": 1,
+   "dogru": 2,
    "yanlis": 4
   },
   "Veryansın TV": {
-   "dogru": 2,
+   "dogru": 3,
    "yanlis": 1
   },
   "Yayla Haber": {
@@ -304,7 +311,7 @@
    "yanlis": 2
   },
   "Yeniçağ Gazetesi": {
-   "dogru": 3,
+   "dogru": 4,
    "yanlis": 9
   },
   "Yeşil Afşin Gazetesi": {
@@ -336,7 +343,7 @@
    "yanlis": 8
   },
   "Kısa Dalga": {
-   "dogru": 4,
+   "dogru": 5,
    "yanlis": 6
   },
   "kayserihaber.com": {
@@ -392,7 +399,7 @@
    "yanlis": 2
   },
   "Düzce TV": {
-   "dogru": 4,
+   "dogru": 5,
    "yanlis": 4
   },
   "En Son Haber": {
@@ -436,7 +443,7 @@
    "yanlis": 1
   },
   "Hunat TV": {
-   "dogru": 1,
+   "dogru": 2,
    "yanlis": 0
   },
   "Kırıkkale Manşet Gazetesi": {
@@ -460,7 +467,7 @@
    "yanlis": 3
   },
   "Okur Gazetesi": {
-   "dogru": 2,
+   "dogru": 3,
    "yanlis": 2
   },
   "Ordu Yeni Dönem Gazetesi": {
@@ -492,7 +499,7 @@
    "yanlis": 0
   },
   "Son Dakika": {
-   "dogru": 3,
+   "dogru": 4,
    "yanlis": 6
   },
   "Son haberler": {
@@ -516,7 +523,7 @@
    "yanlis": 2
   },
   "Uşak Haber Gazetesi": {
-   "dogru": 1,
+   "dogru": 2,
    "yanlis": 1
   },
   "Uşak Olay": {
@@ -632,7 +639,7 @@
    "yanlis": 4
   },
   "Süper Kanal TV": {
-   "dogru": 2,
+   "dogru": 3,
    "yanlis": 2
   },
   "İnegöl Online": {
@@ -692,7 +699,7 @@
    "yanlis": 4
   },
   "İzmir’de Son Dakika": {
-   "dogru": 2,
+   "dogru": 3,
    "yanlis": 1
   },
   "Haber Fark": {
@@ -704,7 +711,7 @@
    "yanlis": 3
   },
   "YatırımX": {
-   "dogru": 1,
+   "dogru": 2,
    "yanlis": 2
   },
   "Yeni Şafak": {
@@ -720,7 +727,7 @@
    "yanlis": 5
   },
   "Gazete Kritik": {
-   "dogru": 4,
+   "dogru": 5,
    "yanlis": 5
   },
   "YENİ ASYA": {
@@ -880,7 +887,7 @@
    "yanlis": 2
   },
   "Habere Güven": {
-   "dogru": 2,
+   "dogru": 3,
    "yanlis": 3
   },
   "Habertürk": {
@@ -996,7 +1003,7 @@
    "yanlis": 2
   },
   "Şok Gazetesi": {
-   "dogru": 1,
+   "dogru": 2,
    "yanlis": 3
   },
   "Foreks.com": {
@@ -1028,7 +1035,7 @@
    "yanlis": 1
   },
   "dokuz8HABER": {
-   "dogru": 2,
+   "dogru": 3,
    "yanlis": 4
   },
   "Akhisar Press Haber": {
@@ -1068,7 +1075,7 @@
    "yanlis": 2
   },
   "2Eylül Haber": {
-   "dogru": 1,
+   "dogru": 2,
    "yanlis": 2
   },
   "Alanya Türk": {
@@ -1108,7 +1115,7 @@
    "yanlis": 1
   },
   "Yurt Gazetesi": {
-   "dogru": 0,
+   "dogru": 1,
    "yanlis": 1
   },
   "https://www.babaocagi.com/": {
@@ -1172,7 +1179,7 @@
    "yanlis": 0
   },
   "Paratic Haber": {
-   "dogru": 2,
+   "dogru": 3,
    "yanlis": 2
   },
   "ShiftDelete.Net": {
@@ -1204,7 +1211,7 @@
    "yanlis": 2
   },
   "Haberhergün": {
-   "dogru": 2,
+   "dogru": 3,
    "yanlis": 3
   },
   "Karadeniz Gazetesi": {
@@ -1220,7 +1227,7 @@
    "yanlis": 1
   },
   "Gazete Oksijen": {
-   "dogru": 0,
+   "dogru": 1,
    "yanlis": 2
   },
   "GazeteKalem": {
@@ -1536,7 +1543,7 @@
    "yanlis": 1
   },
   "Gazete İpekyol": {
-   "dogru": 0,
+   "dogru": 1,
    "yanlis": 1
   },
   "Gündem Van": {
@@ -1568,7 +1575,7 @@
    "yanlis": 2
   },
   "İşin Olsa": {
-   "dogru": 0,
+   "dogru": 1,
    "yanlis": 2
   },
   "Enerji Ekonomisi": {
@@ -1604,7 +1611,7 @@
    "yanlis": 2
   },
   "Adayorum": {
-   "dogru": 1,
+   "dogru": 2,
    "yanlis": 1
   },
   "Artı Siirt": {
@@ -1652,15 +1659,15 @@
    "yanlis": 1
   },
   "Evrensel": {
-   "dogru": 0,
+   "dogru": 1,
    "yanlis": 4
   },
   "Habererk.com": {
-   "dogru": 1,
+   "dogru": 2,
    "yanlis": 6
   },
   "Haber Fokus": {
-   "dogru": 0,
+   "dogru": 1,
    "yanlis": 2
   },
   "Haber.com": {
@@ -1676,7 +1683,7 @@
    "yanlis": 2
   },
   "724ege.com": {
-   "dogru": 1,
+   "dogru": 2,
    "yanlis": 1
   },
   "Yorumla": {
@@ -1920,7 +1927,7 @@
    "yanlis": 1
   },
   "F5Haber": {
-   "dogru": 0,
+   "dogru": 1,
    "yanlis": 1
   },
   "Haber Gazetesi": {
@@ -2036,7 +2043,7 @@
    "yanlis": 1
   },
   "Sağlık Personeli Haber Net": {
-   "dogru": 0,
+   "dogru": 1,
    "yanlis": 1
   },
   "Torbalı Güncel": {
@@ -2044,7 +2051,7 @@
    "yanlis": 1
   },
   "ekovitrin": {
-   "dogru": 0,
+   "dogru": 1,
    "yanlis": 1
   },
   "https://www.kirmizisaat.com/": {
@@ -2058,6 +2065,30 @@
   "Öz Diyarbakır Gazetesi": {
    "dogru": 0,
    "yanlis": 1
+  },
+  "BESNİ GÜNCEL": {
+   "dogru": 1,
+   "yanlis": 0
+  },
+  "Demokrat Haber": {
+   "dogru": 1,
+   "yanlis": 0
+  },
+  "Denizli Aktüel": {
+   "dogru": 1,
+   "yanlis": 0
+  },
+  "Gaziantep'in Habercisi": {
+   "dogru": 1,
+   "yanlis": 0
+  },
+  "Kanal 46": {
+   "dogru": 1,
+   "yanlis": 0
+  },
+  "Personel Sağlık Net": {
+   "dogru": 1,
+   "yanlis": 0
   }
  }
 }
