@@ -6321,7 +6321,51 @@
   "yon": "zam",
   "tutar": 2.1,
   "siteler": [
+   "Kocaeli TV",
    "politikam.com"
+  ]
+ },
+ {
+  "gun": "2026-12-13",
+  "yakit": "motorin",
+  "yon": "indirim",
+  "tutar": 3.5,
+  "siteler": [
+   "A Gazete",
+   "ABC Haber",
+   "Aksaray İnternet Haber Gazetesi",
+   "Artı Siirt",
+   "BodrumTime",
+   "Düzce TV",
+   "Gaziantep'in Habercisi",
+   "Haber Expres",
+   "Hisse.net",
+   "Instagram",
+   "Kamudanhaber",
+   "Karaköse Haber",
+   "Kayseri Haber",
+   "Line Haber",
+   "Manşet Haber",
+   "Memurlar.Net",
+   "Muğla Yenigün",
+   "Ortadoğu Gazetesi",
+   "Samsun Gazetesi",
+   "Sanayi Gazetesi",
+   "Siirt haber",
+   "Türkiye Eğitim",
+   "Yeni Birlik",
+   "Yeni Malatya Haber",
+   "Şok Gazetesi",
+   "Şırnak Haber 73"
+  ]
+ },
+ {
+  "gun": "2026-12-13",
+  "yakit": "motorin",
+  "yon": "indirim",
+  "tutar": 4.0,
+  "siteler": [
+   "Ticari Hayat"
   ]
  }
 ]
