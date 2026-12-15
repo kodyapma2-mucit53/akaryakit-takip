@@ -6427,5 +6427,103 @@
   "siteler": [
    "Ticari Hayat"
   ]
+ },
+ {
+  "gun": "2026-12-15",
+  "yakit": "motorin",
+  "yon": "indirim",
+  "tutar": 3.5,
+  "siteler": [
+   "Aksu TV Haber",
+   "Aydın Haberleri",
+   "Bursa Saati Gazetesi",
+   "Haber7",
+   "Kent Gazetesi",
+   "Kocaeli Denge",
+   "Mynet Finans",
+   "Sanayi Gazetesi",
+   "Saray Medya",
+   "Son Havadis",
+   "Çağdaş Kocaeli Gazetesi",
+   "Şanlıurfa Olay"
+  ]
+ },
+ {
+  "gun": "2026-12-15",
+  "yakit": "benzin",
+  "yon": "indirim",
+  "tutar": 2.0,
+  "siteler": [
+   "Aksu TV Haber",
+   "Büyük Sivas Haber",
+   "Hisse.net",
+   "Howl.Link",
+   "Malatya Flaş Haber",
+   "Malatya Haber, Malatya Haberi, Malatya Son Dakika Haberleri",
+   "Malatyadan",
+   "Sanayi Gazetesi",
+   "Yeni İzmir Haber"
+  ]
+ },
+ {
+  "gun": "2026-12-15",
+  "yakit": "motorin",
+  "yon": "indirim",
+  "tutar": 3.0,
+  "siteler": [
+   "Aksu TV Haber",
+   "Hisse.net",
+   "Howl.Link",
+   "Malatya Haber, Malatya Haberi, Malatya Son Dakika Haberleri"
+  ]
+ },
+ {
+  "gun": "2026-12-15",
+  "yakit": "motorin",
+  "yon": "indirim",
+  "tutar": 2.0,
+  "siteler": [
+   "Büyük Sivas Haber",
+   "Malatya Flaş Haber",
+   "Malatyadan",
+   "Yeni İzmir Haber"
+  ]
+ },
+ {
+  "gun": "2026-12-15",
+  "yakit": "motorin",
+  "yon": "indirim",
+  "tutar": 5.0,
+  "siteler": [
+   "Bursa Hakimiyet",
+   "Samsun Gazetesi"
+  ]
+ },
+ {
+  "gun": "2026-12-15",
+  "yakit": "benzin",
+  "yon": "indirim",
+  "tutar": 6.5600000000000005,
+  "siteler": [
+   "Alanya Postası"
+  ]
+ },
+ {
+  "gun": "2026-12-15",
+  "yakit": "motorin",
+  "yon": "indirim",
+  "tutar": 6.5600000000000005,
+  "siteler": [
+   "Alanya Postası"
+  ]
+ },
+ {
+  "gun": "2026-12-15",
+  "yakit": "benzin",
+  "yon": "indirim",
+  "tutar": 3.0,
+  "siteler": [
+   "Howl.Link"
+  ]
  }
 ]
