@@ -6541,6 +6541,7 @@
    "Haberler.com",
    "Howl.Link",
    "Kısa Dalga",
+   "Ulusal Post",
    "dokuz8HABER",
    "politikam.com",
    "İşin Olsa"
@@ -6612,6 +6613,37 @@
   "tutar": 6.5600000000000005,
   "siteler": [
    "Alanya Postası"
+  ]
+ },
+ {
+  "gun": "2026-12-16",
+  "yakit": "benzin",
+  "yon": "indirim",
+  "tutar": 1.74,
+  "siteler": [
+   "Aksu TV Haber",
+   "Gaziantep'in Habercisi",
+   "Howl.Link",
+   "Ulusal Post",
+   "politikam.com"
+  ]
+ },
+ {
+  "gun": "2026-12-16",
+  "yakit": "motorin",
+  "yon": "indirim",
+  "tutar": 0.82,
+  "siteler": [
+   "Yeniçağ Gazetesi"
+  ]
+ },
+ {
+  "gun": "2026-12-16",
+  "yakit": "benzin",
+  "yon": "indirim",
+  "tutar": 0.72,
+  "siteler": [
+   "Yeniçağ Gazetesi"
   ]
  }
 ]
