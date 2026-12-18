@@ -1,30 +1,6 @@
 [
  {
   "gun": "2026-11-06",
-  "yakit": "motorin",
-  "yon": "indirim",
-  "tutar": null,
-  "siteler": [
-   "A Haber",
-   "Başka Gazete",
-   "Besni Ekspres",
-   "Boyoz Haber",
-   "Haber Sunum",
-   "Kamudanhaber",
-   "Medyascope",
-   "Memurlar.Net",
-   "Milli Gazete",
-   "Nefes Gazetesi",
-   "Pusula Haber",
-   "Telgraf Gazetesi",
-   "Turktime",
-   "birgun.net",
-   "nefes",
-   "İstanbul Ticaret Gazetesi"
-  ]
- },
- {
-  "gun": "2026-11-06",
   "yakit": "benzin",
   "yon": "indirim",
   "tutar": 4.8,
@@ -19109,6 +19085,17 @@
    "Doğubayazıt Gazetesi",
    "Instagram",
    "Merhaba Gazetesi"
+  ]
+ },
+ {
+  "gun": "2026-12-18",
+  "yakit": "motorin",
+  "yon": "zam",
+  "tutar": null,
+  "siteler": [
+   "Anka Haber",
+   "Güneş TV",
+   "Sendika.Org"
   ]
  }
 ]
