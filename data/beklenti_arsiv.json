@@ -3,21 +3,6 @@
   "gun": "2026-11-06",
   "yakit": "benzin",
   "yon": "indirim",
-  "tutar": 4.8,
-  "siteler": [
-   "Afyon Türkeli Gazetesi",
-   "Borsanın Gündemi",
-   "Ege Alternatif",
-   "Hisse.net",
-   "Kangal Gündem",
-   "Uşak Olay",
-   "YURT HABERLERİ.net"
-  ]
- },
- {
-  "gun": "2026-11-06",
-  "yakit": "benzin",
-  "yon": "indirim",
   "tutar": null,
   "siteler": [
    "A Haber",
@@ -19094,6 +19079,18 @@
   "tutar": null,
   "siteler": [
    "Anka Haber",
+   "Güneş TV",
+   "Sendika.Org"
+  ]
+ },
+ {
+  "gun": "2026-12-18",
+  "yakit": "motorin",
+  "yon": "zam",
+  "tutar": null,
+  "siteler": [
+   "Anka Haber",
+   "Eskişehir Haberleri",
    "Güneş TV",
    "Sendika.Org"
   ]
