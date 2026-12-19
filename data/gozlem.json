@@ -6665,9 +6665,55 @@
   "yon": "zam",
   "tutar": 3.15,
   "siteler": [
+   "724ege.com",
+   "AHB Medya",
+   "Akşam Haberleri",
+   "Alanya Postası",
    "Anka Haber",
+   "Ankara Masası",
+   "Artı Siirt",
+   "Aydın Haberleri",
+   "Düzce TV",
+   "EKOTÜRK",
+   "Ege Alternatif",
+   "Ekovitrin Haber",
+   "Evrensel",
+   "GZT",
+   "Gazete Kritik",
+   "Gerçek Taraf",
+   "Güneş TV",
+   "Günışığı Gazetesi",
+   "Haber Kenti",
+   "Haber TR",
+   "Habererk.com",
+   "Haberhergün",
    "Haberler",
+   "Howl.link",
+   "Independent Türkçe",
    "Instagram",
+   "Kayseri Haber",
+   "Kent Gazetesi",
+   "Kocaeli Gündem",
+   "Kısa Dalga",
+   "Maraş Ana Haber",
+   "Memur 365",
+   "Memurlar.Net",
+   "Pamukova Halk",
+   "Paranın Yönü",
+   "Sakarya Yenihaber",
+   "Sivas İrade",
+   "Son Havadis",
+   "Sözcü 18",
+   "Toros Gazetesi",
+   "Türkiye Eğitim",
+   "Yeni Alanya",
+   "Yeni İzmir Haber",
+   "Yeniçağ Gazetesi",
+   "Yeşil Afşin Gazetesi",
+   "dokuz8HABER",
+   "politikam.com",
+   "sonhaberler.com",
+   "yeniufukgazetesi",
    "İlkhaber Gazetesi"
   ]
  },
@@ -6679,6 +6725,16 @@
   "siteler": [
    "Doğruhaber",
    "Kayserim.net"
+  ]
+ },
+ {
+  "gun": "2026-12-19",
+  "yakit": "motorin",
+  "yon": "indirim",
+  "tutar": 3.15,
+  "siteler": [
+   "Bu Sabah Malatya",
+   "Diken"
   ]
  }
 ]
