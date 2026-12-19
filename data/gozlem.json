@@ -6658,5 +6658,27 @@
    "Instagram",
    "Merhaba Gazetesi"
   ]
+ },
+ {
+  "gun": "2026-12-19",
+  "yakit": "motorin",
+  "yon": "zam",
+  "tutar": 3.15,
+  "siteler": [
+   "Anka Haber",
+   "Haberler",
+   "Instagram",
+   "İlkhaber Gazetesi"
+  ]
+ },
+ {
+  "gun": "2026-12-19",
+  "yakit": "motorin",
+  "yon": "zam",
+  "tutar": 3.0,
+  "siteler": [
+   "Doğruhaber",
+   "Kayserim.net"
+  ]
  }
 ]

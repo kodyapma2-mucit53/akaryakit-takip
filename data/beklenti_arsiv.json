@@ -1,61 +1,6 @@
 [
  {
   "gun": "2026-11-06",
-  "yakit": "motorin",
-  "yon": "indirim",
-  "tutar": null,
-  "siteler": [
-   "A Haber",
-   "Başka Gazete",
-   "Besni Ekspres",
-   "Boyoz Haber",
-   "Diken",
-   "Diyarbakir.Net",
-   "Ekonomim",
-   "Ensonhaber",
-   "Gazete Oksijen",
-   "Haber Sunum",
-   "Kamudanhaber",
-   "Medyascope",
-   "Memurlar.Net",
-   "Merhaba Gazetesi",
-   "Merhaba Haber",
-   "Nefes Gazetesi",
-   "Nokta Gazetesi",
-   "Pusula Haber",
-   "Saray Medya",
-   "T24",
-   "Telgraf Gazetesi",
-   "Turktime",
-   "birgun.net",
-   "İstanbul Ticaret Gazetesi"
-  ]
- },
- {
-  "gun": "2026-11-06",
-  "yakit": "benzin",
-  "yon": "indirim",
-  "tutar": 6.08,
-  "siteler": [
-   "AHB Medya",
-   "AjansHaber",
-   "EHA Medya",
-   "Haberlisin",
-   "Instagram",
-   "Kocaeli Denge",
-   "Memur 365",
-   "Muğla Yenigün",
-   "Paratic Haber",
-   "ShiftDelete.Net",
-   "Yaşam Gazetesi",
-   "Yeni Alanya",
-   "Yeniufuk Gazetesi",
-   "Yeniçağ Gazetesi",
-   "kayserihaber.com"
-  ]
- },
- {
-  "gun": "2026-11-06",
   "yakit": "benzin",
   "yon": "indirim",
   "tutar": 4.8,
@@ -19028,6 +18973,41 @@
    "Merhaba Gazetesi",
    "Merhaba Haber",
    "Sendika.Org"
+  ]
+ },
+ {
+  "gun": "2026-12-19",
+  "yakit": "motorin",
+  "yon": "zam",
+  "tutar": null,
+  "siteler": [
+   "12punto",
+   "Aydın Kulis",
+   "Boyoz Haber",
+   "Büyük Sivas Haber",
+   "Elips Haber",
+   "Ensonhaber",
+   "F5Haber",
+   "Gazete Oksijen",
+   "Haberler",
+   "Lider Haber",
+   "Merhaba Gazetesi",
+   "Onedio",
+   "Son Dakika",
+   "Sonsöz Gazetesi",
+   "dokuzeylul.com"
+  ]
+ },
+ {
+  "gun": "2026-12-19",
+  "yakit": "motorin",
+  "yon": "zam",
+  "tutar": 3.15,
+  "siteler": [
+   "Anka Haber",
+   "Haberler",
+   "Instagram",
+   "İlkhaber Gazetesi"
   ]
  }
 ]

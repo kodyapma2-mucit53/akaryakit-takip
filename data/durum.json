@@ -1,18 +1,15 @@
 {
  "gonderilen": {
-  "2026-12-16|benzin|indirim|None": "2026-12-16T05:37:31.964102+03:00",
-  "2026-12-16|motorin|indirim|4.82": "2026-12-16T05:37:31.964102+03:00",
-  "2026-12-16|benzin|indirim|1.72": "2026-12-16T05:37:31.964102+03:00",
-  "2026-12-16|motorin|indirim|5.0": "2026-12-16T05:37:31.964102+03:00",
   "2026-12-16|benzin|indirim|1.74": "2026-12-16T17:13:10.331603+03:00",
   "iptal|akaryakıt fiyatları 16 aralık 2026: benzine, motorine indirim gelecek mi, iptal ": "2026-12-16T17:13:10.331603+03:00",
   "2026-12-17|motorin|indirim|None": "2026-12-17T01:19:47.251816+03:00",
   "iptal|akaryakıtta ötv tutarları değişti! benzin ve motorin ne kadar oldu, indirim ipta": "2026-12-17T01:19:47.251816+03:00",
   "iptal|benzin ve motorine ötv artışı geldi! araç sahiplerinin beklediği indirim iptal o": "2026-12-17T12:39:20.402209+03:00",
   "iptal|beklenen çifte indirim iptal mi oldu? işte pompa fiyatları!": "2026-12-17T12:39:20.402209+03:00",
-  "2026-12-18|motorin|zam|None": "2026-12-18T15:32:14.722774+03:00"
+  "2026-12-18|motorin|zam|None": "2026-12-18T15:32:14.722774+03:00",
+  "2026-12-19|motorin|zam|3.15": "2026-12-19T09:55:46.543381+03:00"
  },
- "son_calisma": "2026-12-19T04:13:47.846269+03:00",
+ "son_calisma": "2026-12-19T09:55:46.543381+03:00",
  "opet_son": {
   "34": {
    "il": "İstanbul",
