@@ -8,22 +8,22 @@
   "2026-12-21|motorin|zam|3.15": "2026-12-21T22:56:32.095791+03:00",
   "2026-12-22|motorin|zam|None": "2026-12-22T05:05:17.188974+03:00"
  },
- "son_calisma": "2026-12-22T11:48:16.815383+03:00",
+ "son_calisma": "2026-12-22T19:40:12.677858+03:00",
  "opet_son": {
   "34": {
    "il": "İstanbul",
    "fiyat": {
-    "benzin": 74.79
+    "benzin": 74.89
    }
   },
   "25": {
    "il": "Erzurum",
    "fiyat": {
-    "benzin": 77.0
+    "benzin": 77.1
    }
   }
  },
- "opet_lastupdate": "19.12.2026",
+ "opet_lastupdate": "22.12.2026",
  "opet_urun_adlari": [
   "Fuel Oil",
   "Gazyağı",
@@ -34,7 +34,7 @@
  ],
  "son_pompa_degisim": {
   "motorin": "2026-12-15",
-  "benzin": "2026-12-15"
+  "benzin": "2026-12-23"
  },
  "degisim_gecmis": [
   [
@@ -190,6 +190,11 @@
   [
    "motorin",
    "2026-12-15",
+   0.1
+  ],
+  [
+   "benzin",
+   "2026-12-23",
    0.1
   ]
  ],
