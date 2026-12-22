@@ -1,28 +1,6 @@
 [
  {
   "gun": "2026-11-06",
-  "yakit": "benzin",
-  "yon": "indirim",
-  "tutar": 4.8,
-  "siteler": [
-   "Uşak Olay",
-   "YURT HABERLERİ.net",
-   "Yeniçağ Gazetesi"
-  ]
- },
- {
-  "gun": "2026-11-06",
-  "yakit": "benzin",
-  "yon": "indirim",
-  "tutar": 6.0,
-  "siteler": [
-   "Alanya Postası",
-   "Haberci TV",
-   "https://www.vanhaber.tr/"
-  ]
- },
- {
-  "gun": "2026-11-06",
   "yakit": "motorin",
   "yon": "indirim",
   "tutar": null,
@@ -19875,6 +19853,55 @@
    "yeniufukgazetesi",
    "İlke Haber Ajansı",
    "İlke TV"
+  ]
+ },
+ {
+  "gun": "2026-12-23",
+  "yakit": "motorin",
+  "yon": "zam",
+  "tutar": 3.15,
+  "siteler": [
+   "ABC Haber",
+   "Afyon Yerel Haber",
+   "Alanya Postası",
+   "Ankara Masası",
+   "Bağımsız Kocaeli Gazetesi",
+   "Büyük Sivas Haber",
+   "EKOTÜRK",
+   "Elips Haber",
+   "Gazete Oksijen",
+   "Gözlem Gazetesi",
+   "Haber 7",
+   "Haber Gazetesi",
+   "Haber Hürriyeti",
+   "Habertürk",
+   "Howl.link",
+   "Manisa Manşet Gazetesi",
+   "Manşet Haber",
+   "Merhaba Gazetesi",
+   "Mynet Finans",
+   "Pamukova Halk",
+   "Sabır Gazetesi",
+   "Sanayi Gazetesi",
+   "Son Dakika",
+   "Tirebolu Haber",
+   "Ulusal Post",
+   "Yozgat Hakimiyet",
+   "Yozgat Çamlık Gazetesi",
+   "bianlikhaber.com",
+   "İlke TV"
+  ]
+ },
+ {
+  "gun": "2026-12-23",
+  "yakit": "benzin",
+  "yon": "zam",
+  "tutar": 2.1,
+  "siteler": [
+   "2Eylül Haber",
+   "ABC Haber",
+   "Merhaba Gazetesi",
+   "NetGaste"
   ]
  }
 ]
