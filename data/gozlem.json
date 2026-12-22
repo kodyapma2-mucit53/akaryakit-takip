@@ -7164,5 +7164,49 @@
    "Şok Gazetesi",
    "Şırnak Haber"
   ]
+ },
+ {
+  "gun": "2026-12-22",
+  "yakit": "motorin",
+  "yon": "zam",
+  "tutar": 3.15,
+  "siteler": [
+   "Alanya Postası",
+   "Düzce TV",
+   "Egeli Gazete",
+   "Ekovitrin Haber",
+   "F5Haber",
+   "Haber Gazetesi",
+   "Haberay",
+   "Haberlisin",
+   "Haberton",
+   "Kent Gazetesi",
+   "Kocaeli Denge",
+   "Kocaeli TV",
+   "Manisa Manşet Gazetesi",
+   "Mardin Life",
+   "Memurlar.Net",
+   "Muhalif",
+   "Paratic Haber",
+   "Referans Türk",
+   "Sabır Gazetesi",
+   "Tirebolu Haber",
+   "Türkgün",
+   "Ulusal Post",
+   "YatırımX",
+   "Yaşam Gazetesi",
+   "Yozgat Çamlık Gazetesi",
+   "politikam.com",
+   "Şırnak Haber"
+  ]
+ },
+ {
+  "gun": "2026-12-22",
+  "yakit": "motorin",
+  "yon": "zam",
+  "tutar": 2.57,
+  "siteler": [
+   "Doğubayazıt Gazetesi"
+  ]
  }
 ]
