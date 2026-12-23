@@ -7312,6 +7312,7 @@
   "tutar": 3.19,
   "siteler": [
    "ABC Haber",
+   "Adıyamanlılar Net",
    "Afyon Yerel Haber",
    "Ankara Masası",
    "Bağımsız Kocaeli Gazetesi",
@@ -7320,6 +7321,7 @@
    "Gazete Oksijen",
    "Gözlem Gazetesi",
    "Haber 7",
+   "Haber Ekspres",
    "Haber Gazetesi",
    "Haber Hürriyeti",
    "Haberton",
@@ -7344,7 +7346,10 @@
    "2Eylül Haber",
    "ABC Haber",
    "Amed TV",
+   "Arifiye'den Haber",
    "Bundle",
+   "Diyarbakir.Net",
+   "Haber Gündemim",
    "Haberhergün",
    "Hey Haber",
    "Hisse.net",
@@ -7352,9 +7357,12 @@
    "Malabadi Haber",
    "Merhaba Gazetesi",
    "NetGaste",
+   "Son Kocaeli Gazetesi",
    "Türkiye'de İş Dünyası",
    "Uşak Olay",
    "Yaşam Gazetesi",
+   "www.kentgazetesi.com",
+   "Öz Diyarbakır Gazetesi",
    "İnegöl Yerel Haber",
    "İzmir’de Son Dakika",
    "Şanlıurfa Olay",
@@ -7369,15 +7377,24 @@
   "siteler": [
    "24 Saat Gazetesi",
    "Adayorum",
+   "BATI AKDENiZ TV®",
    "Bursa Hakimiyet",
+   "Büyük Sivas Haber",
    "Diken",
    "GZT",
    "Gazete Kritik",
    "Haber Ekspres",
    "Haber Önses",
+   "Howl.link",
    "Instagram",
+   "Kamu Son Dakika Haberleri",
+   "Kocaeli Koz",
    "Kısa Dalga",
+   "Line Haber",
+   "Ordu Ulak",
+   "Ortadoğu Gazetesi",
    "Seydişehir Haber",
+   "Yeniufuk Gazetesi",
    "https://www.babaocagi.com/",
    "İlke Haber Ajansı"
   ]
@@ -7388,6 +7405,7 @@
   "yon": "zam",
   "tutar": 0.3,
   "siteler": [
+   "Anka Haber",
    "Aydın Haber, Son Dakika Aydın Haberleri | Aydinpost.com",
    "Habererk.com",
    "Haberler",
@@ -7410,6 +7428,7 @@
   "yon": "zam",
   "tutar": 1.8599999999999999,
   "siteler": [
+   "Gerçek Haberci",
    "politikam.com"
   ]
  }
