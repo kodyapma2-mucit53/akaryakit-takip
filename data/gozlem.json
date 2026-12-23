@@ -7431,5 +7431,99 @@
    "Gerçek Haberci",
    "politikam.com"
   ]
+ },
+ {
+  "gun": "2026-12-24",
+  "yakit": "benzin",
+  "yon": "zam",
+  "tutar": 2.3,
+  "siteler": [
+   "24 Saat Gazetesi",
+   "Adayorum",
+   "BATI AKDENiZ TV®",
+   "Bursa Hakimiyet",
+   "Büyük Sivas Haber",
+   "Diken",
+   "GZT",
+   "Gazete Kritik",
+   "Haber Ekspres",
+   "Haber Önses",
+   "Howl.link",
+   "Instagram",
+   "Kamu Son Dakika Haberleri",
+   "Kocaeli Koz",
+   "Kulis TV",
+   "Kısa Dalga",
+   "Line Haber",
+   "Yeniufuk Gazetesi",
+   "İlke Haber Ajansı"
+  ]
+ },
+ {
+  "gun": "2026-12-24",
+  "yakit": "benzin",
+  "yon": "zam",
+  "tutar": 2.11,
+  "siteler": [
+   "2Eylül Haber",
+   "Amed TV",
+   "Arifiye'den Haber",
+   "Dosya Haber",
+   "Hey Haber",
+   "Hisse.net",
+   "Kent Gazetesi",
+   "Kocaeli Gazetesi",
+   "Malabadi Haber",
+   "Sanayi Gazetesi",
+   "Son Kocaeli Gazetesi",
+   "Türkiye'de İş Dünyası",
+   "Yaşam Gazetesi",
+   "Öz Diyarbakır Gazetesi",
+   "İzmir’de Son Dakika",
+   "Şanlıurfa Olay",
+   "Şok Gazetesi"
+  ]
+ },
+ {
+  "gun": "2026-12-24",
+  "yakit": "benzin",
+  "yon": "zam",
+  "tutar": 0.3,
+  "siteler": [
+   "Aydın Haber, Son Dakika Aydın Haberleri | Aydinpost.com",
+   "Habererk.com",
+   "Haberler",
+   "Son Dakika"
+  ]
+ },
+ {
+  "gun": "2026-12-24",
+  "yakit": "motorin",
+  "yon": "zam",
+  "tutar": 3.19,
+  "siteler": [
+   "Haber Ekspres",
+   "Manşet Haber"
+  ]
+ },
+ {
+  "gun": "2026-12-24",
+  "yakit": "benzin",
+  "yon": "zam",
+  "tutar": 1.8599999999999999,
+  "siteler": [
+   "Gerçek Haberci",
+   "politikam.com"
+  ]
+ },
+ {
+  "gun": "2026-12-24",
+  "yakit": "motorin",
+  "yon": "zam",
+  "tutar": 2.11,
+  "siteler": [
+   "Kocaeli Gazetesi",
+   "Yaşam Gazetesi"
+  ]
  }
 ]
