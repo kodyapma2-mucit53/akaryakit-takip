@@ -7304,5 +7304,48 @@
    "Merhaba Gazetesi",
    "NetGaste"
   ]
+ },
+ {
+  "gun": "2026-12-23",
+  "yakit": "motorin",
+  "yon": "zam",
+  "tutar": 3.19,
+  "siteler": [
+   "ABC Haber",
+   "Afyon Yerel Haber",
+   "Ankara Masası",
+   "Bağımsız Kocaeli Gazetesi",
+   "EKOTÜRK",
+   "Eskişehir Haberleri",
+   "Gazete Oksijen",
+   "Gözlem Gazetesi",
+   "Haber 7",
+   "Haber Gazetesi",
+   "Haber Hürriyeti",
+   "Howl.link",
+   "Manşet Haber",
+   "Merhaba Gazetesi",
+   "Mynet Finans",
+   "Pamukova Halk",
+   "Son Dakika",
+   "Tirebolu Haber",
+   "bianlikhaber.com",
+   "İlke TV"
+  ]
+ },
+ {
+  "gun": "2026-12-23",
+  "yakit": "benzin",
+  "yon": "zam",
+  "tutar": 2.11,
+  "siteler": [
+   "2Eylül Haber",
+   "ABC Haber",
+   "Bundle",
+   "Hey Haber",
+   "Merhaba Gazetesi",
+   "NetGaste",
+   "İnegöl Yerel Haber"
+  ]
  }
 ]
