@@ -7322,6 +7322,7 @@
    "Haber 7",
    "Haber Gazetesi",
    "Haber Hürriyeti",
+   "Haberton",
    "Howl.link",
    "Manşet Haber",
    "Merhaba Gazetesi",
@@ -7330,6 +7331,7 @@
    "Son Dakika",
    "Tirebolu Haber",
    "bianlikhaber.com",
+   "yeniufukgazetesi",
    "İlke TV"
   ]
  },
@@ -7341,11 +7343,74 @@
   "siteler": [
    "2Eylül Haber",
    "ABC Haber",
+   "Amed TV",
    "Bundle",
+   "Haberhergün",
    "Hey Haber",
+   "Hisse.net",
+   "Kocaeli Gazetesi",
+   "Malabadi Haber",
    "Merhaba Gazetesi",
    "NetGaste",
-   "İnegöl Yerel Haber"
+   "Türkiye'de İş Dünyası",
+   "Uşak Olay",
+   "Yaşam Gazetesi",
+   "İnegöl Yerel Haber",
+   "İzmir’de Son Dakika",
+   "Şanlıurfa Olay",
+   "Şok Gazetesi"
+  ]
+ },
+ {
+  "gun": "2026-12-23",
+  "yakit": "benzin",
+  "yon": "zam",
+  "tutar": 2.3,
+  "siteler": [
+   "24 Saat Gazetesi",
+   "Adayorum",
+   "Bursa Hakimiyet",
+   "Diken",
+   "GZT",
+   "Gazete Kritik",
+   "Haber Ekspres",
+   "Haber Önses",
+   "Instagram",
+   "Kısa Dalga",
+   "Seydişehir Haber",
+   "https://www.babaocagi.com/",
+   "İlke Haber Ajansı"
+  ]
+ },
+ {
+  "gun": "2026-12-23",
+  "yakit": "benzin",
+  "yon": "zam",
+  "tutar": 0.3,
+  "siteler": [
+   "Aydın Haber, Son Dakika Aydın Haberleri | Aydinpost.com",
+   "Habererk.com",
+   "Haberler",
+   "Son Dakika"
+  ]
+ },
+ {
+  "gun": "2026-12-23",
+  "yakit": "motorin",
+  "yon": "zam",
+  "tutar": 2.11,
+  "siteler": [
+   "Kocaeli Gazetesi",
+   "Yaşam Gazetesi"
+  ]
+ },
+ {
+  "gun": "2026-12-23",
+  "yakit": "benzin",
+  "yon": "zam",
+  "tutar": 1.8599999999999999,
+  "siteler": [
+   "politikam.com"
   ]
  }
 ]
