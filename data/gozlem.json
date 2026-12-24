@@ -7444,6 +7444,7 @@
    "Bursa Hakimiyet",
    "Büyük Sivas Haber",
    "Diken",
+   "Edirne Ahval",
    "GZT",
    "Gazete Kritik",
    "Haber Ekspres",
@@ -7455,6 +7456,7 @@
    "Kulis TV",
    "Kısa Dalga",
    "Line Haber",
+   "Radyo Trafik",
    "Yeniufuk Gazetesi",
    "cumha.com.tr",
    "İlke Haber Ajansı"
@@ -7525,6 +7527,15 @@
   "siteler": [
    "Kocaeli Gazetesi",
    "Yaşam Gazetesi"
+  ]
+ },
+ {
+  "gun": "2026-12-24",
+  "yakit": "benzin",
+  "yon": "zam",
+  "tutar": 2.4,
+  "siteler": [
+   "Alanya Postası"
   ]
  }
 ]
