@@ -7538,5 +7538,34 @@
   "siteler": [
    "Alanya Postası"
   ]
+ },
+ {
+  "gun": "2026-12-25",
+  "yakit": "benzin",
+  "yon": "zam",
+  "tutar": 2.3,
+  "siteler": [
+   "Edirne Ahval",
+   "Radyo Trafik",
+   "cumha.com.tr"
+  ]
+ },
+ {
+  "gun": "2026-12-25",
+  "yakit": "benzin",
+  "yon": "zam",
+  "tutar": 2.11,
+  "siteler": [
+   "Sanayi Gazetesi"
+  ]
+ },
+ {
+  "gun": "2026-12-25",
+  "yakit": "benzin",
+  "yon": "zam",
+  "tutar": 2.4,
+  "siteler": [
+   "Alanya Postası"
+  ]
  }
 ]
