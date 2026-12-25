@@ -1,40 +1,6 @@
 [
  {
   "gun": "2026-11-07",
-  "yakit": "motorin",
-  "yon": "indirim",
-  "tutar": 5.47,
-  "siteler": [
-   "EHA Medya",
-   "Egeli Gazete",
-   "Fethiye Haber",
-   "Haber Ege",
-   "Haber Gündemim",
-   "Haber49",
-   "Instagram",
-   "Kocaeli Denge",
-   "Kocaeli Kent Gazetesi",
-   "Kütahya'nın Sesi Gazetesi",
-   "Kısa Dalga",
-   "Malatya Söz",
-   "Mardin Life",
-   "Medyahaber.com",
-   "Muşkara Haber",
-   "Odatv",
-   "Pamukova Halk",
-   "Samsun Gazetesi",
-   "Siirt haber",
-   "Urfanın Nabzı",
-   "Yayla Haber",
-   "emlak 365",
-   "İzmir’de Son Dakika",
-   "İşte Kocaeli Gazetesi",
-   "Şırnak Haber",
-   "Şırnak Haber 73"
-  ]
- },
- {
-  "gun": "2026-11-07",
   "yakit": "benzin",
   "yon": "indirim",
   "tutar": 6.08,
@@ -19721,6 +19687,31 @@
    "Edirne Ahval",
    "Radyo Trafik",
    "cumha.com.tr"
+  ]
+ },
+ {
+  "gun": "2026-12-25",
+  "yakit": "benzin",
+  "yon": "zam",
+  "tutar": null,
+  "siteler": [
+   "ABC Haber",
+   "Akhisar Press Haber",
+   "Demokrat Kocaeli",
+   "Haber TR",
+   "Haber Vakti",
+   "Haber32",
+   "Milli Gazete",
+   "Mynet Finans",
+   "Samanyolu Haber",
+   "T24",
+   "T24 on MSN",
+   "Yeni Alanya",
+   "abcgazetesi",
+   "tv100 Haber",
+   "Çağdaş Kocaeli Gazetesi",
+   "İmza Gazetesi",
+   "Şırnak Ajans"
   ]
  }
 ]
