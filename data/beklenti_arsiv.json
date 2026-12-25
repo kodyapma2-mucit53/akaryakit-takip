@@ -1,54 +1,6 @@
 [
  {
   "gun": "2026-11-07",
-  "yakit": "benzin",
-  "yon": "indirim",
-  "tutar": 6.08,
-  "siteler": [
-   "AHB Medya",
-   "Instagram"
-  ]
- },
- {
-  "gun": "2026-11-07",
-  "yakit": "benzin",
-  "yon": "indirim",
-  "tutar": null,
-  "siteler": [
-   "24 Saat Gazetesi Ankara",
-   "Afyon Türkeli Gazetesi",
-   "Aksu TV Haber",
-   "Diyarbakir.Net",
-   "EKOTÜRK",
-   "Fethiye Haber",
-   "Kamudanhaber",
-   "Kocaeli Denge",
-   "Kocaeli Gazetesi",
-   "Konya'nın Sesi",
-   "Manisa Haberleri",
-   "Manisa Kulis Haber",
-   "Medya Urfa",
-   "Medya Yenigün Gazetesi",
-   "Medyaradar",
-   "Milliyet",
-   "Mynet",
-   "Sakarya Son Dakika",
-   "Saray Medya",
-   "Siirt'te",
-   "Son Dakika",
-   "Son Mühür",
-   "T24",
-   "Türkiye Gazetesi",
-   "Yeni Şebinkarahisar Gazetesi",
-   "Yüksekova Halkın Sesi",
-   "birgun.net",
-   "tv100 Haber",
-   "İnternet Haber",
-   "İzmir’de Son Dakika"
-  ]
- },
- {
-  "gun": "2026-11-07",
   "yakit": "motorin",
   "yon": "indirim",
   "tutar": null,
@@ -19712,6 +19664,42 @@
    "Çağdaş Kocaeli Gazetesi",
    "İmza Gazetesi",
    "Şırnak Ajans"
+  ]
+ },
+ {
+  "gun": "2026-12-25",
+  "yakit": "benzin",
+  "yon": "zam",
+  "tutar": null,
+  "siteler": [
+   "ABC Haber",
+   "Akhisar Press Haber",
+   "Demokrat Kocaeli",
+   "F5Haber",
+   "Haber TR",
+   "Haber Vakti",
+   "Haber32",
+   "Milli Gazete",
+   "Muhalif",
+   "Muğla Yenigün",
+   "Mynet Finans",
+   "Samanyolu Haber",
+   "T24",
+   "Yeni Alanya",
+   "tv100 Haber",
+   "Çağdaş Kocaeli Gazetesi",
+   "İmza Gazetesi"
+  ]
+ },
+ {
+  "gun": "2026-12-25",
+  "yakit": "benzin",
+  "yon": "zam",
+  "tutar": 2.3,
+  "siteler": [
+   "Edirne Ahval",
+   "Radyo Trafik",
+   "Tirebolu Haber"
   ]
  }
 ]
