@@ -7575,18 +7575,38 @@
   "yon": "indirim",
   "tutar": 2.0,
   "siteler": [
+   "ABC Haber",
+   "Afyon Habertürk",
+   "Anka Haber",
    "Aydinpost",
    "Aydın Haber, Son Dakika Aydın Haberleri | Aydinpost.com",
+   "Boyoz Haber",
+   "Evrensel",
    "Gazete Kritik",
    "Haber 500",
    "Kısa Dalga",
    "MEDYARADAR",
+   "Medyaradar",
+   "Siirt haber",
    "Son Dakika",
    "YatırımX",
    "Yeni Asya",
+   "Yeniçağ Gazetesi",
+   "abcgazetesi",
    "dokuz8HABER",
    "politikam.com",
    "www.babaocagi.com.tr"
+  ]
+ },
+ {
+  "gun": "2026-12-28",
+  "yakit": "benzin",
+  "yon": "zam",
+  "tutar": 2.05,
+  "siteler": [
+   "Yeniçağ Gazetesi",
+   "dokuz8HABER",
+   "Şanlıurfa Gazetesi"
   ]
  }
 ]
