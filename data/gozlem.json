@@ -7608,5 +7608,42 @@
    "dokuz8HABER",
    "Şanlıurfa Gazetesi"
   ]
+ },
+ {
+  "gun": "2026-12-29",
+  "yakit": "motorin",
+  "yon": "indirim",
+  "tutar": 2.0,
+  "siteler": [
+   "ABC Haber",
+   "Afyon Habertürk",
+   "Anka Haber",
+   "Boyoz Haber",
+   "Evrensel",
+   "Gazete Kritik",
+   "Haber 500",
+   "Kısa Dalga",
+   "Medyaradar",
+   "Siirt haber",
+   "Son Dakika",
+   "YatırımX",
+   "Yeni Asya",
+   "Yeniçağ Gazetesi",
+   "abcgazetesi",
+   "dokuz8HABER",
+   "politikam.com",
+   "www.babaocagi.com.tr"
+  ]
+ },
+ {
+  "gun": "2026-12-29",
+  "yakit": "benzin",
+  "yon": "zam",
+  "tutar": 2.05,
+  "siteler": [
+   "Yeniçağ Gazetesi",
+   "dokuz8HABER",
+   "Şanlıurfa Gazetesi"
+  ]
  }
 ]
