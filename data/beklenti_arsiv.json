@@ -3,92 +3,6 @@
   "gun": "2026-11-07",
   "yakit": "motorin",
   "yon": "indirim",
-  "tutar": 5.47,
-  "siteler": [
-   "Aksu TV Haber",
-   "EHA Medya",
-   "Egeli Gazete",
-   "Fethiye Haber",
-   "Haber Ege",
-   "Haber Gündemim",
-   "Haber49",
-   "Instagram",
-   "Kocaeli Denge",
-   "Kocaeli Kent Gazetesi",
-   "Kütahya'nın Sesi Gazetesi",
-   "Kısa Dalga",
-   "Malatya Söz",
-   "Mardin Life",
-   "Medyahaber.com",
-   "Muhalif",
-   "Muşkara Haber",
-   "Odatv",
-   "Pamukova Halk",
-   "Samsun Gazetesi",
-   "Siirt haber",
-   "Urfanın Nabzı",
-   "Yayla Haber",
-   "emlak 365",
-   "İzmir’de Son Dakika",
-   "İşte Kocaeli Gazetesi",
-   "Şırnak Haber",
-   "Şırnak Haber 73"
-  ]
- },
- {
-  "gun": "2026-11-07",
-  "yakit": "benzin",
-  "yon": "indirim",
-  "tutar": null,
-  "siteler": [
-   "24 Saat Gazetesi Ankara",
-   "Afyon Türkeli Gazetesi",
-   "Aksu TV Haber",
-   "Diyarbakir.Net",
-   "Fethiye Haber",
-   "Kamudanhaber",
-   "Kocaeli Denge",
-   "Konya Yenigün",
-   "Konya'nın Sesi",
-   "Manisa Haberleri",
-   "Manisa Kulis Haber",
-   "Medya Urfa",
-   "Medya Yenigün Gazetesi",
-   "Medyaradar",
-   "Milliyet",
-   "Mynet",
-   "Sakarya Gazetesi",
-   "Sakarya Son Dakika",
-   "Saray Medya",
-   "Siirt'te",
-   "Son Dakika",
-   "Son Mühür",
-   "T24",
-   "Türkiye Gazetesi",
-   "Yeni Şebinkarahisar Gazetesi",
-   "Yüksekova Halkın Sesi",
-   "birgun.net",
-   "tv100 Haber",
-   "www.ajansflash.com",
-   "İnternet Haber",
-   "İzmir’de Son Dakika"
-  ]
- },
- {
-  "gun": "2026-11-07",
-  "yakit": "benzin",
-  "yon": "indirim",
-  "tutar": 6.08,
-  "siteler": [
-   "Instagram",
-   "Memurlar.Net",
-   "Radyo Trafik"
-  ]
- },
- {
-  "gun": "2026-11-07",
-  "yakit": "motorin",
-  "yon": "indirim",
   "tutar": null,
   "siteler": [
    "24 Saat Gazetesi Ankara",
@@ -19325,6 +19239,50 @@
  },
  {
   "gun": "2026-12-29",
+  "yakit": "motorin",
+  "yon": "zam",
+  "tutar": null,
+  "siteler": [
+   "Doğubayazıt Gazetesi",
+   "Sanayi Gazetesi",
+   "Saray Medya",
+   "İstanbul Ticaret Gazetesi"
+  ]
+ },
+ {
+  "gun": "2026-12-30",
+  "yakit": "motorin",
+  "yon": "indirim",
+  "tutar": 2.0,
+  "siteler": [
+   "Aydınlık",
+   "Bölge Haber Gazetesi",
+   "Doviz.com",
+   "Hisse.net",
+   "Kamudanhaber",
+   "Memur 365",
+   "Merhaba Yozgat Gazetesi",
+   "Timeturk",
+   "Tirebolu Haber",
+   "bursa tv",
+   "politikam.com"
+  ]
+ },
+ {
+  "gun": "2026-12-30",
+  "yakit": "benzin",
+  "yon": "zam",
+  "tutar": null,
+  "siteler": [
+   "Doğubayazıt Gazetesi",
+   "Kamudanhaber",
+   "Sanayi Gazetesi",
+   "Timeturk",
+   "Tirebolu Haber"
+  ]
+ },
+ {
+  "gun": "2026-12-30",
   "yakit": "motorin",
   "yon": "zam",
   "tutar": null,

@@ -7661,5 +7661,24 @@
    "dokuz8HABER",
    "Şanlıurfa Gazetesi"
   ]
+ },
+ {
+  "gun": "2026-12-30",
+  "yakit": "motorin",
+  "yon": "indirim",
+  "tutar": 2.0,
+  "siteler": [
+   "Aydınlık",
+   "Bölge Haber Gazetesi",
+   "Doviz.com",
+   "Hisse.net",
+   "Kamudanhaber",
+   "Memur 365",
+   "Merhaba Yozgat Gazetesi",
+   "Timeturk",
+   "Tirebolu Haber",
+   "bursa tv",
+   "politikam.com"
+  ]
  }
 ]
