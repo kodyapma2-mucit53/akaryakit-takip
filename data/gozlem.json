@@ -7774,5 +7774,98 @@
   "siteler": [
    "Kent Gazetesi"
   ]
+ },
+ {
+  "gun": "2026-12-31",
+  "yakit": "motorin",
+  "yon": "indirim",
+  "tutar": 3.26,
+  "siteler": [
+   "45 Haber",
+   "A Haber",
+   "Afyon Türkeli Gazetesi",
+   "Alanya Postası",
+   "Almancax",
+   "Anka Haber",
+   "Antalya Körfez Gazetesi",
+   "Avaz Türk",
+   "Aydın Haberleri",
+   "Bugün Kocaeli Gazetesi",
+   "Bursa Hakimiyet",
+   "Dosya Haber",
+   "Düzce TV",
+   "Ege Saati",
+   "Egeli Gazete",
+   "Evrensel",
+   "GZT",
+   "Günaydın Trabzon",
+   "Güneş TV",
+   "Günışığı Gazetesi",
+   "Haber Aktüel",
+   "Haber Ekspres",
+   "Haber Extra",
+   "Haber Gazetesi",
+   "Haber TR",
+   "Habererk.com",
+   "Haberhergün",
+   "Howl.Link",
+   "Instagram",
+   "Kayseri Haber",
+   "Konya Bakış",
+   "Konya Şehir Haberleri",
+   "Malatya Flaş Haber",
+   "Medyahaber.com",
+   "Muhalif",
+   "N Haber İzmir",
+   "NetGaste",
+   "Pamukova Halk",
+   "Paratic Haber",
+   "Samsun Gazetesi",
+   "Sanayi Gazetesi",
+   "Tirebolu Haber",
+   "Van Bölge Gazetesi",
+   "Yenigün Gazetesi",
+   "Yeniufuk Gazetesi",
+   "politikam.com",
+   "Çağdaş Kocaeli Gazetesi",
+   "İzmir’de Son Dakika",
+   "İşin Olsa"
+  ]
+ },
+ {
+  "gun": "2026-12-31",
+  "yakit": "motorin",
+  "yon": "indirim",
+  "tutar": 1.5,
+  "siteler": [
+   "Cumhuriyet"
+  ]
+ },
+ {
+  "gun": "2026-12-31",
+  "yakit": "motorin",
+  "yon": "indirim",
+  "tutar": 3.6,
+  "siteler": [
+   "Howl.Link"
+  ]
+ },
+ {
+  "gun": "2026-12-31",
+  "yakit": "motorin",
+  "yon": "indirim",
+  "tutar": 3.0,
+  "siteler": [
+   "Kayseri Gündem Gazetesi"
+  ]
+ },
+ {
+  "gun": "2026-12-31",
+  "yakit": "motorin",
+  "yon": "indirim",
+  "tutar": 26.0,
+  "siteler": [
+   "Kent Gazetesi"
+  ]
  }
 ]
