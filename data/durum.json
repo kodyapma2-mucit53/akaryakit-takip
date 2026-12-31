@@ -30,9 +30,11 @@
   "iptal|akaryakıtta 2027’nin ilk zammı iptal!": "2026-12-31T15:11:10.523339+03:00",
   "iptal|benzin, motorin ve lpg'ye gelmesi beklenen zam iptal edildi! işte yeni ötv karar": "2026-12-31T15:11:10.523339+03:00",
   "iptal|akaryakıtta beklenen zam iptal edildi! benzin ve motorinde ötv artışı durduruldu": "2026-12-31T15:11:10.523339+03:00",
-  "iptal|sürücülere yılbaşı müjdesi resmi gazete’de: benzin, motorin ve lpg’de otomatik ö": "2026-12-31T15:11:10.523339+03:00"
+  "iptal|sürücülere yılbaşı müjdesi resmi gazete’de: benzin, motorin ve lpg’de otomatik ö": "2026-12-31T15:11:10.523339+03:00",
+  "iptal|akaryakıtta beklenen zam iptal edildi: ötv kararı resmi gazete'de": "2026-12-31T23:11:14.716495+03:00",
+  "iptal|akaryakıtta beklenen zam iptal edildi! ötv artışı durduruldu": "2026-12-31T23:11:14.716495+03:00"
  },
- "son_calisma": "2026-12-31T15:11:10.523339+03:00",
+ "son_calisma": "2026-12-31T23:11:14.716495+03:00",
  "opet_son": {
   "34": {
    "il": "İstanbul",
