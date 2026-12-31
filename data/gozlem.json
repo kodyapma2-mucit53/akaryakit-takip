@@ -7869,5 +7869,40 @@
   "siteler": [
    "Kent Gazetesi"
   ]
+ },
+ {
+  "gun": "2026-12-31",
+  "yakit": "motorin",
+  "yon": "indirim",
+  "tutar": 1.8,
+  "siteler": [
+   "Anka Haber",
+   "Egeli Gazete",
+   "Haber Expres",
+   "Haberhergün",
+   "Instagram",
+   "Memurlar.Net",
+   "dokuz8HABER",
+   "İlke Haber Ajansı"
+  ]
+ },
+ {
+  "gun": "2026-12-31",
+  "yakit": "motorin",
+  "yon": "indirim",
+  "tutar": 5.06,
+  "siteler": [
+   "ilkses",
+   "İLKSES Gazetesi"
+  ]
+ },
+ {
+  "gun": "2026-12-31",
+  "yakit": "motorin",
+  "yon": "indirim",
+  "tutar": 0.06,
+  "siteler": [
+   "NNC Haber"
+  ]
  }
 ]

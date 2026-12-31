@@ -1,6 +1,5 @@
 {
  "gonderilen": {
-  "2026-12-28|motorin|indirim|2.0": "2026-12-28T12:41:58.492713+03:00",
   "2026-12-28|benzin|zam|2.05": "2026-12-28T23:46:38.809574+03:00",
   "iptal|akaryakıta ötv zammı iptal mi edildi? benzin ve motorine ocak ayında zam gelecek": "2026-12-29T15:22:31.364895+03:00",
   "iptal|akaryakıta gelecek zam iptal...": "2026-12-29T15:22:31.364895+03:00",
@@ -24,9 +23,16 @@
   "iptal|benzin ve motorine beklenen zam iptal mi oluyor? akaryakıtta ötv artışıyla ilgil": "2026-12-30T19:57:00.731765+03:00",
   "iptal|benzin ve motorine bu gece indirim: akaryakıt zam mı indirim mi derken indirime ": "2026-12-30T19:57:00.731765+03:00",
   "iptal|akaryakıtta ötv zammı iptal mi edilecek? benzin ve motorin fiyatları için yeni k": "2026-12-31T01:44:42.275077+03:00",
-  "iptal|ötv zammı iptal: indirim geliyor!": "2026-12-31T01:44:42.275077+03:00"
+  "iptal|ötv zammı iptal: indirim geliyor!": "2026-12-31T01:44:42.275077+03:00",
+  "2026-12-31|motorin|indirim|1.8": "2026-12-31T15:11:10.523339+03:00",
+  "iptal|cumhurbaşkanı kararıyla akaryakıt ötv artışı ertelendi": "2026-12-31T15:11:10.523339+03:00",
+  "iptal|alanya'da benzin ve motorine zam iptal edildi! işte detaylar": "2026-12-31T15:11:10.523339+03:00",
+  "iptal|akaryakıtta 2027’nin ilk zammı iptal!": "2026-12-31T15:11:10.523339+03:00",
+  "iptal|benzin, motorin ve lpg'ye gelmesi beklenen zam iptal edildi! işte yeni ötv karar": "2026-12-31T15:11:10.523339+03:00",
+  "iptal|akaryakıtta beklenen zam iptal edildi! benzin ve motorinde ötv artışı durduruldu": "2026-12-31T15:11:10.523339+03:00",
+  "iptal|sürücülere yılbaşı müjdesi resmi gazete’de: benzin, motorin ve lpg’de otomatik ö": "2026-12-31T15:11:10.523339+03:00"
  },
- "son_calisma": "2026-12-31T06:39:32.171021+03:00",
+ "son_calisma": "2026-12-31T15:11:10.523339+03:00",
  "opet_son": {
   "34": {
    "il": "İstanbul",
