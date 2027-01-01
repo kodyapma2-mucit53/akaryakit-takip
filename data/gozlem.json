@@ -7924,8 +7924,10 @@
    "Instagram",
    "Kayserim.net",
    "Line Haber",
+   "Malatya Cadde",
    "Mardin Life",
    "Memurlar.Net",
+   "Ulusal Post",
    "Yeni Birlik",
    "Yeni Söke Gazetesi",
    "YeniSöke Gazetesi",
@@ -7963,6 +7965,35 @@
   "siteler": [
    "YatırımX",
    "İLKSES Gazetesi"
+  ]
+ },
+ {
+  "gun": "2027-01-01",
+  "yakit": "lpg",
+  "yon": "indirim",
+  "tutar": 4.0,
+  "siteler": [
+   "ABDPost.com",
+   "Ankara Haber",
+   "Ereğli Önder Gazetesi",
+   "Haberhergün",
+   "Howl.Link",
+   "Karaman Uyanış Gazetesi",
+   "Maraş Ana Haber",
+   "Odakgazetesi",
+   "Ulusal Kanal",
+   "Urfanatik",
+   "Yeni Ufuk Gazetesi",
+   "yeniufuk.com.tr"
+  ]
+ },
+ {
+  "gun": "2027-01-01",
+  "yakit": "motorin",
+  "yon": "indirim",
+  "tutar": 4.0,
+  "siteler": [
+   "Howl.Link"
   ]
  }
 ]
