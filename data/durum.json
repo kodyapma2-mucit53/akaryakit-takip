@@ -34,9 +34,12 @@
   "iptal|akaryakıtta beklenen zam iptal edildi! ötv artışı durduruldu": "2026-12-31T23:11:14.716495+03:00",
   "2027-01-01|motorin|indirim|None": "2027-01-01T04:37:49.689815+03:00",
   "2027-01-01|motorin|indirim|3.26": "2027-01-01T04:37:49.689815+03:00",
-  "iptal|akaryakıta beklenen zam iptal edildi! benzin ve motorin kullananlara müjde": "2027-01-01T04:37:49.689815+03:00"
+  "iptal|akaryakıta beklenen zam iptal edildi! benzin ve motorin kullananlara müjde": "2027-01-01T04:37:49.689815+03:00",
+  "2027-01-01|lpg|indirim|None": "2027-01-01T12:39:44.157474+03:00",
+  "iptal|2027 akaryakıt ötv zammı iptal mi edildi? benzin, motorin ve lpg fiyatları ne ol": "2027-01-01T12:39:44.157474+03:00",
+  "iptal|akaryakıtta ötv zammı durduruldu! benzin ve motorine zam gelmeyecek": "2027-01-01T12:39:44.157474+03:00"
  },
- "son_calisma": "2027-01-01T04:37:49.689815+03:00",
+ "son_calisma": "2027-01-01T12:39:44.157474+03:00",
  "opet_son": {
   "34": {
    "il": "İstanbul",
