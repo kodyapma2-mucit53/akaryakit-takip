@@ -7907,5 +7907,53 @@
   "siteler": [
    "NNC Haber"
   ]
+ },
+ {
+  "gun": "2027-01-01",
+  "yakit": "motorin",
+  "yon": "indirim",
+  "tutar": 1.8,
+  "siteler": [
+   "Anka Haber",
+   "Egeli Gazete",
+   "Haberhergün",
+   "Instagram",
+   "Line Haber",
+   "Memurlar.Net",
+   "Yeni Söke Gazetesi",
+   "dokuz8HABER",
+   "İlke Haber Ajansı",
+   "İşte Kocaeli"
+  ]
+ },
+ {
+  "gun": "2027-01-01",
+  "yakit": "motorin",
+  "yon": "indirim",
+  "tutar": 3.26,
+  "siteler": [
+   "Haber Gazetesi",
+   "Sanayi Gazetesi",
+   "Yorumla.Net",
+   "politikam.com"
+  ]
+ },
+ {
+  "gun": "2027-01-01",
+  "yakit": "motorin",
+  "yon": "indirim",
+  "tutar": 0.06,
+  "siteler": [
+   "NNC Haber"
+  ]
+ },
+ {
+  "gun": "2027-01-01",
+  "yakit": "motorin",
+  "yon": "indirim",
+  "tutar": 5.06,
+  "siteler": [
+   "İLKSES Gazetesi"
+  ]
  }
 ]
