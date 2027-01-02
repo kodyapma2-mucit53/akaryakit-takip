@@ -1,105 +1,6 @@
 [
  {
   "gun": "2026-11-08",
-  "yakit": "benzin",
-  "yon": "indirim",
-  "tutar": null,
-  "siteler": [
-   "Kocaeli Denge",
-   "Konya Yenigün",
-   "Medya Yenigün Gazetesi",
-   "www.ajansflash.com"
-  ]
- },
- {
-  "gun": "2026-11-08",
-  "yakit": "motorin",
-  "yon": "indirim",
-  "tutar": 5.47,
-  "siteler": [
-   "Aksu TV Haber",
-   "Haber49",
-   "Kocaeli Denge",
-   "emlak 365"
-  ]
- },
- {
-  "gun": "2026-11-08",
-  "yakit": "motorin",
-  "yon": "indirim",
-  "tutar": null,
-  "siteler": [
-   "24 Saat Gazetesi Ankara",
-   "Analiz Gazetesi",
-   "Artı Gerçek",
-   "Ege Postası",
-   "Haber Gazetesi",
-   "LEBLEBİ TV",
-   "Medyatava",
-   "Mynet Finans",
-   "Notbir",
-   "Ortadoğu Gazetesi",
-   "Sözcü Gazetesi",
-   "Yıldız Haber",
-   "birgun.net",
-   "halk54.com",
-   "ilkses",
-   "tv100 Haber",
-   "İlkses Gazetesi",
-   "İz Gazete"
-  ]
- },
- {
-  "gun": "2026-11-08",
-  "yakit": "motorin",
-  "yon": "indirim",
-  "tutar": null,
-  "siteler": [
-   "24 Saat Gazetesi Ankara",
-   "Analiz Gazetesi",
-   "Artı Gerçek",
-   "Ege Postası",
-   "Haber Gazetesi",
-   "LEBLEBİ TV",
-   "Medyatava",
-   "Mynet Finans",
-   "Notbir",
-   "Sözcü Gazetesi",
-   "Yıldız Haber",
-   "birgun.net",
-   "halk54.com",
-   "ilkses",
-   "tv100 Haber",
-   "İlkses Gazetesi",
-   "İz Gazete"
-  ]
- },
- {
-  "gun": "2026-11-08",
-  "yakit": "motorin",
-  "yon": "indirim",
-  "tutar": null,
-  "siteler": [
-   "24 Saat Gazetesi Ankara",
-   "Analiz Gazetesi",
-   "Artı Gerçek",
-   "Başka Gazete",
-   "Ege Postası",
-   "LEBLEBİ TV",
-   "Medyatava",
-   "Mynet Finans",
-   "Notbir",
-   "Sözcü Gazetesi",
-   "birgun.net",
-   "halk54.com",
-   "ilkses",
-   "tv100 Haber",
-   "İlkses Gazetesi",
-   "İz Gazete"
-  ]
- },
- {
-  "gun": "2026-11-08",
   "yakit": "motorin",
   "yon": "indirim",
   "tutar": null,
@@ -19138,6 +19039,86 @@
  },
  {
   "gun": "2027-01-01",
+  "yakit": "motorin",
+  "yon": "zam",
+  "tutar": null,
+  "siteler": [
+   "Ankara Haber",
+   "Gaziantep27 Gazetesi",
+   "Odakgazetesi",
+   "Vietnam.vn"
+  ]
+ },
+ {
+  "gun": "2027-01-02",
+  "yakit": "motorin",
+  "yon": "indirim",
+  "tutar": null,
+  "siteler": [
+   "ABDPost.com",
+   "AHB Medya",
+   "Ayıntab Gazetesi",
+   "Diken",
+   "Kamudanhaber",
+   "Odakgazetesi",
+   "Pembe Pusula",
+   "Telgraf Gazetesi",
+   "Ulusal Kanal",
+   "Van Ekspres",
+   "Yeni Ufuk Gazetesi",
+   "ekovitrin",
+   "Özgün Kocaeli Gazetesi",
+   "İz Gazete"
+  ]
+ },
+ {
+  "gun": "2027-01-02",
+  "yakit": "lpg",
+  "yon": "indirim",
+  "tutar": 4.0,
+  "siteler": [
+   "ABDPost.com",
+   "Ankara Haber",
+   "Haberhergün",
+   "Howl.Link",
+   "Karaman Uyanış Gazetesi",
+   "Maraş Ana Haber",
+   "Odakgazetesi",
+   "Pembe Pusula",
+   "Ulusal Kanal",
+   "Yeni Ufuk Gazetesi"
+  ]
+ },
+ {
+  "gun": "2027-01-02",
+  "yakit": "benzin",
+  "yon": "zam",
+  "tutar": null,
+  "siteler": [
+   "ABDPost.com",
+   "Ankara Haber",
+   "Gaziantep27 Gazetesi",
+   "Kamudanhaber",
+   "Pembe Pusula",
+   "Vietnam.vn",
+   "Yeni Ufuk Gazetesi"
+  ]
+ },
+ {
+  "gun": "2027-01-02",
+  "yakit": "motorin",
+  "yon": "indirim",
+  "tutar": 1.8,
+  "siteler": [
+   "Habererk.com",
+   "Haberhergün",
+   "Kayserim.net",
+   "YeniSöke Gazetesi",
+   "İşte Kocaeli"
+  ]
+ },
+ {
+  "gun": "2027-01-02",
   "yakit": "motorin",
   "yon": "zam",
   "tutar": null,

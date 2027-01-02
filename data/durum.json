@@ -1,11 +1,5 @@
 {
  "gonderilen": {
-  "2026-12-29|benzin|zam|None": "2026-12-29T23:26:37.053205+03:00",
-  "iptal|akaryakıtta 2 tl’lik ötv zammı iptal edilebilir!": "2026-12-29T23:26:37.053205+03:00",
-  "iptal|akaryakıtta ötv ne zaman güncellenecek? benzine ocak zammı iptal mi, 4 ocak'ta n": "2026-12-29T23:26:37.053205+03:00",
-  "iptal|akaryakıta ötv zammı iptal mi?": "2026-12-29T23:26:37.053205+03:00",
-  "iptal|akaryakıtta beklenen zam iptal! ocak ayında ötv zammı yok": "2026-12-29T23:26:37.053205+03:00",
-  "iptal|akaryakıtta 2 tl’lik zam iptal mi ediliyor? yeni yıl öncesi dikkat çeken ötv haz": "2026-12-29T23:26:37.053205+03:00",
   "2026-12-30|motorin|indirim|2.0": "2026-12-30T04:34:40.176843+03:00",
   "iptal|akaryakıta ötv zammı ocak 2027'de gelecek mi? benzin ve motorine 2 liralık zam i": "2026-12-30T04:34:40.176843+03:00",
   "baski|motorin|2026-12-15|-|1": "2026-12-30T11:38:07.564011+03:00",
@@ -33,9 +27,10 @@
   "iptal|2027 akaryakıt ötv zammı iptal mi edildi? benzin, motorin ve lpg fiyatları ne ol": "2027-01-01T12:39:44.157474+03:00",
   "iptal|akaryakıtta ötv zammı durduruldu! benzin ve motorine zam gelmeyecek": "2027-01-01T12:39:44.157474+03:00",
   "2027-01-01|lpg|indirim|4.0": "2027-01-01T21:07:48.076597+03:00",
-  "2027-01-01|benzin|zam|None": "2027-01-01T21:07:48.076597+03:00"
+  "2027-01-01|benzin|zam|None": "2027-01-01T21:07:48.076597+03:00",
+  "2027-01-02|motorin|indirim|1.8": "2027-01-02T03:06:31.923902+03:00"
  },
- "son_calisma": "2027-01-01T21:07:48.076597+03:00",
+ "son_calisma": "2027-01-02T03:06:31.923902+03:00",
  "opet_son": {
   "34": {
    "il": "İstanbul",

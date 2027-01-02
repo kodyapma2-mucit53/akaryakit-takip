@@ -7995,5 +7995,45 @@
   "siteler": [
    "Howl.Link"
   ]
+ },
+ {
+  "gun": "2027-01-02",
+  "yakit": "lpg",
+  "yon": "indirim",
+  "tutar": 4.0,
+  "siteler": [
+   "ABDPost.com",
+   "Ankara Haber",
+   "Haberhergün",
+   "Howl.Link",
+   "Karaman Uyanış Gazetesi",
+   "Maraş Ana Haber",
+   "Odakgazetesi",
+   "Pembe Pusula",
+   "Ulusal Kanal",
+   "Yeni Ufuk Gazetesi"
+  ]
+ },
+ {
+  "gun": "2027-01-02",
+  "yakit": "motorin",
+  "yon": "indirim",
+  "tutar": 1.8,
+  "siteler": [
+   "Habererk.com",
+   "Haberhergün",
+   "Kayserim.net",
+   "YeniSöke Gazetesi",
+   "İşte Kocaeli"
+  ]
+ },
+ {
+  "gun": "2027-01-02",
+  "yakit": "motorin",
+  "yon": "indirim",
+  "tutar": 4.0,
+  "siteler": [
+   "Howl.Link"
+  ]
  }
 ]
