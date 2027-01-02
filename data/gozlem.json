@@ -8003,15 +8003,19 @@
   "tutar": 4.0,
   "siteler": [
    "ABDPost.com",
+   "Adıyaman Işık Gazetesi",
    "Ankara Haber",
+   "Haber Ekspres",
    "Haberhergün",
    "Howl.Link",
    "Karaman Uyanış Gazetesi",
    "Maraş Ana Haber",
    "Odakgazetesi",
    "Pembe Pusula",
+   "Sabah",
    "Ulusal Kanal",
-   "Yeni Ufuk Gazetesi"
+   "Yeni Ufuk Gazetesi",
+   "www.ayakustuhaber.com"
   ]
  },
  {
@@ -8034,6 +8038,63 @@
   "tutar": 4.0,
   "siteler": [
    "Howl.Link"
+  ]
+ },
+ {
+  "gun": "2027-01-02",
+  "yakit": "motorin",
+  "yon": "zam",
+  "tutar": 1.6600000000000001,
+  "siteler": [
+   "AjansHaber",
+   "Alanya Postası",
+   "Ankara Haber",
+   "Bursa Hakimiyet",
+   "Büyük Sivas Haber",
+   "Doviz.com",
+   "Doğubayazıt Gazetesi",
+   "Dürüst Haber",
+   "Düzce TV",
+   "EKOTÜRK",
+   "Ege Alternatif",
+   "Elips Haber",
+   "Ensonhaber",
+   "GZT",
+   "Gazete Pencere",
+   "Gazete İlk Sayfa",
+   "Gaziantep27 Gazetesi",
+   "Günaydın Trabzon",
+   "Güven Gazetesi",
+   "Haber Ekspres",
+   "Haber TR",
+   "Haberler.com",
+   "Halk TV",
+   "Kamudanhaber",
+   "Kayserim.net",
+   "Mebpersonel.Com",
+   "Medyatava",
+   "Memurlar.Net",
+   "Milli İrade Gazetesi",
+   "Odakgazetesi",
+   "Referans Türk",
+   "Sivas Memleket Gazetesi",
+   "Yeni Bakış Gazetesi İzmir",
+   "Yeniçağ Gazetesi",
+   "Yeşil Afşin Gazetesi",
+   "Yorumla.Net",
+   "hamlegazetesi.com",
+   "kayserihaber.com",
+   "politikam.com",
+   "urfahaber.com"
+  ]
+ },
+ {
+  "gun": "2027-01-02",
+  "yakit": "motorin",
+  "yon": "indirim",
+  "tutar": 5.0,
+  "siteler": [
+   "Haber 7"
   ]
  }
 ]

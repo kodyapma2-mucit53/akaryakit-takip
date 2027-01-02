@@ -1,10 +1,5 @@
 {
  "gonderilen": {
-  "baski|motorin|2026-12-15|-|1": "2026-12-30T11:38:07.564011+03:00",
-  "2026-12-30|motorin|indirim|None": "2026-12-30T11:38:07.564011+03:00",
-  "2026-12-30|motorin|indirim|3.26": "2026-12-30T11:38:07.564011+03:00",
-  "iptal|motorine dev zam iptal edilecek! üstüne bir de indirim gelecek": "2026-12-30T11:38:07.564011+03:00",
-  "iptal|akaryakıtta ötv zammı iptal: gece yarısı indirim geliyor": "2026-12-30T11:38:07.564011+03:00",
   "iptal|benzin ve motorine beklenen zam iptal mi oluyor? akaryakıtta ötv artışıyla ilgil": "2026-12-30T19:57:00.731765+03:00",
   "iptal|benzin ve motorine bu gece indirim: akaryakıt zam mı indirim mi derken indirime ": "2026-12-30T19:57:00.731765+03:00",
   "iptal|akaryakıtta ötv zammı iptal mi edilecek? benzin ve motorin fiyatları için yeni k": "2026-12-31T01:44:42.275077+03:00",
@@ -26,9 +21,10 @@
   "iptal|akaryakıtta ötv zammı durduruldu! benzin ve motorine zam gelmeyecek": "2027-01-01T12:39:44.157474+03:00",
   "2027-01-01|lpg|indirim|4.0": "2027-01-01T21:07:48.076597+03:00",
   "2027-01-01|benzin|zam|None": "2027-01-01T21:07:48.076597+03:00",
-  "2027-01-02|motorin|indirim|1.8": "2027-01-02T03:06:31.923902+03:00"
+  "2027-01-02|motorin|indirim|1.8": "2027-01-02T03:06:31.923902+03:00",
+  "2027-01-02|motorin|zam|1.6600000000000001": "2027-01-02T16:32:16.779309+03:00"
  },
- "son_calisma": "2027-01-02T09:03:40.934322+03:00",
+ "son_calisma": "2027-01-02T16:32:16.779309+03:00",
  "opet_son": {
   "34": {
    "il": "İstanbul",
