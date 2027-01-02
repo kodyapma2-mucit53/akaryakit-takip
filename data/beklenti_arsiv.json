@@ -14,29 +14,6 @@
    "Mynet Finans",
    "Notbir",
    "Sözcü Gazetesi",
-   "birgun.net",
-   "halk54.com",
-   "ilkses",
-   "tv100 Haber",
-   "İlkses Gazetesi",
-   "İz Gazete"
-  ]
- },
- {
-  "gun": "2026-11-08",
-  "yakit": "motorin",
-  "yon": "indirim",
-  "tutar": null,
-  "siteler": [
-   "24 Saat Gazetesi Ankara",
-   "Analiz Gazetesi",
-   "Artı Gerçek",
-   "Ege Postası",
-   "LEBLEBİ TV",
-   "Medyatava",
-   "Mynet Finans",
-   "Notbir",
-   "Sözcü Gazetesi",
    "Yıldız Haber",
    "birgun.net",
    "halk54.com",
@@ -19127,6 +19104,24 @@
    "Gaziantep27 Gazetesi",
    "Odakgazetesi",
    "Vietnam.vn"
+  ]
+ },
+ {
+  "gun": "2027-01-02",
+  "yakit": "motorin",
+  "yon": "indirim",
+  "tutar": null,
+  "siteler": [
+   "ABDPost.com",
+   "AHB Medya",
+   "Ayıntab Gazetesi",
+   "Diken",
+   "Kamudanhaber",
+   "Odakgazetesi",
+   "Pembe Pusula",
+   "Ulusal Kanal",
+   "Van Ekspres",
+   "Yeni Ufuk Gazetesi"
   ]
  }
 ]
